@@ -110138,5 +110138,904 @@
       "up_ratio": 0.0,
       "emotion_score": 7.6
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-02T01:05:55+08:00",
+    "trade_date": "2026-12-01",
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3653.22,
+        "pct": -0.58,
+        "change": -21.27,
+        "volume": 546740435.0,
+        "amount": 887296263000.5,
+        "open": 3644.2,
+        "prev_close": 3674.49,
+        "high": 3667.18,
+        "low": 3640.41,
+        "rsi14_daily": 52.84,
+        "rsi14_30m": 66.32,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-01"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2469.09,
+        "pct": -2.88,
+        "change": -73.09,
+        "volume": 213705387.0,
+        "amount": 509191384171.63,
+        "open": 2494.69,
+        "prev_close": 2542.18,
+        "high": 2528.0,
+        "low": 2459.68,
+        "rsi14_daily": 49.86,
+        "rsi14_30m": 59.11,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-01"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1371.68,
+        "pct": -3.54,
+        "change": -50.32,
+        "volume": 11336928.0,
+        "amount": 115045499944.2,
+        "open": 1390.12,
+        "prev_close": 1422.0,
+        "high": 1407.01,
+        "low": 1361.19,
+        "rsi14_daily": 56.47,
+        "rsi14_30m": 59.8,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-01"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 65,
+      "broken": 38,
+      "limit_down": 0,
+      "seal_success_rate": 63.1,
+      "max_streak": 5,
+      "streak_leaders": [
+        {
+          "code": "002197",
+          "name": "证通电子",
+          "pct": 9.953161239624023,
+          "streak": 5,
+          "industry": "计算机设",
+          "seal_fund": 507641776.0,
+          "open_count": 0
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "pct": 10.0,
+          "streak": 4,
+          "industry": "IT服务Ⅱ",
+          "seal_fund": 2220768839.0,
+          "open_count": 0
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "pct": 10.011824607849121,
+          "streak": 4,
+          "industry": "软件开发",
+          "seal_fund": 414390878.0,
+          "open_count": 1
+        },
+        {
+          "code": "603373",
+          "name": "安邦护卫",
+          "pct": 10.005040168762207,
+          "streak": 4,
+          "industry": "专业服务",
+          "seal_fund": 46621255.0,
+          "open_count": 0
+        },
+        {
+          "code": "600641",
+          "name": "先导基电",
+          "pct": 9.986903190612793,
+          "streak": 3,
+          "industry": "半导体",
+          "seal_fund": 524444297.0,
+          "open_count": 0
+        },
+        {
+          "code": "603608",
+          "name": "天创股份",
+          "pct": 10.012284278869629,
+          "streak": 3,
+          "industry": "服装家纺",
+          "seal_fund": 205524414.0,
+          "open_count": 0
+        },
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "pct": 10.00417709350586,
+          "streak": 3,
+          "industry": "通信设备",
+          "seal_fund": 157388283.0,
+          "open_count": 6
+        },
+        {
+          "code": "603186",
+          "name": "华正新材",
+          "pct": 10.00145149230957,
+          "streak": 3,
+          "industry": "元件",
+          "seal_fund": 151916620.0,
+          "open_count": 6
+        },
+        {
+          "code": "000766",
+          "name": "通化金马",
+          "pct": 10.034602165222168,
+          "streak": 3,
+          "industry": "化学制药",
+          "seal_fund": 121109409.0,
+          "open_count": 0
+        },
+        {
+          "code": "000026",
+          "name": "飞亚达",
+          "pct": 10.020790100097656,
+          "streak": 3,
+          "industry": "饰品",
+          "seal_fund": 81205210.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 74.0,
+      "label": "偏强",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK0478",
+          "name": "有色金属",
+          "pct": 1.53,
+          "main_net": 1811483136.0,
+          "main_ratio": 2.05,
+          "super_net": 1731559936.0,
+          "large_net": 79923200.0,
+          "mid_net": -1007927808.0,
+          "small_net": -813380608.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1027",
+          "name": "小金属",
+          "pct": 3.12,
+          "main_net": 1266870368.0,
+          "main_ratio": 4.09,
+          "super_net": 1551204960.0,
+          "large_net": -284334592.0,
+          "mid_net": -537901824.0,
+          "small_net": -730484224.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1626",
+          "name": "稀土",
+          "pct": 10.0,
+          "main_net": 1183337472.0,
+          "main_ratio": 13.35,
+          "super_net": 1401805200.0,
+          "large_net": -218467728.0,
+          "mid_net": -414809808.0,
+          "small_net": -768527680.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1339",
+          "name": "被动元件",
+          "pct": -1.1,
+          "main_net": 987244704.0,
+          "main_ratio": 4.23,
+          "super_net": 492222112.0,
+          "large_net": 495022592.0,
+          "mid_net": -282521344.0,
+          "small_net": -726137856.0,
+          "leader_code": "三环集团",
+          "leader_name": "300408",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1202",
+          "name": "房地产",
+          "pct": 0.94,
+          "main_net": 659714896.0,
+          "main_ratio": 4.06,
+          "super_net": 475425328.0,
+          "large_net": 184289568.0,
+          "mid_net": -167494400.0,
+          "small_net": -492220672.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0451",
+          "name": "房地产开发",
+          "pct": 0.48,
+          "main_net": 565157440.0,
+          "main_ratio": 4.22,
+          "super_net": 422597232.0,
+          "large_net": 142560208.0,
+          "mid_net": -257493248.0,
+          "small_net": -307664064.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1288",
+          "name": "金属新材料",
+          "pct": 3.7,
+          "main_net": 554840400.0,
+          "main_ratio": 4.29,
+          "super_net": 292059536.0,
+          "large_net": 262780864.0,
+          "mid_net": 117664128.0,
+          "small_net": -680847360.0,
+          "leader_code": "金力永磁",
+          "leader_name": "300748",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1618",
+          "name": "磁性材料",
+          "pct": 8.78,
+          "main_net": 518283232.0,
+          "main_ratio": 6.74,
+          "super_net": 320723792.0,
+          "large_net": 197559440.0,
+          "mid_net": 53816832.0,
+          "small_net": -572100048.0,
+          "leader_code": "金力永磁",
+          "leader_name": "300748",
+          "leader_pct": 0.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1044",
+          "name": "生物制品",
+          "pct": 0.11,
+          "main_net": 350384496.0,
+          "main_ratio": 2.19,
+          "super_net": 17426496.0,
+          "large_net": 332958000.0,
+          "mid_net": 396479744.0,
+          "small_net": -747339008.0,
+          "leader_code": "荣昌生物",
+          "leader_name": "688331",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1625",
+          "name": "钨",
+          "pct": 6.17,
+          "main_net": 375897536.0,
+          "main_ratio": 3.63,
+          "super_net": 237088704.0,
+          "large_net": 138808832.0,
+          "mid_net": 45153600.0,
+          "small_net": -421051136.0,
+          "leader_code": "厦门钨业",
+          "leader_name": "600549",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0438",
+          "name": "食品饮料",
+          "pct": -0.12,
+          "main_net": 390601088.0,
+          "main_ratio": 1.12,
+          "super_net": 712971648.0,
+          "large_net": -322370560.0,
+          "mid_net": 177442560.0,
+          "small_net": -599001856.0,
+          "leader_code": "莲花控股",
+          "leader_name": "600186",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1346",
+          "name": "住宅开发",
+          "pct": 0.43,
+          "main_net": 478796736.0,
+          "main_ratio": 4.61,
+          "super_net": 391485104.0,
+          "large_net": 87311632.0,
+          "mid_net": -191734448.0,
+          "small_net": -287062272.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1618",
+          "name": "磁性材料",
+          "pct": 8.78,
+          "main_net": 518283232.0,
+          "main_ratio": 6.74,
+          "super_net": 320723792.0,
+          "large_net": 197559440.0,
+          "mid_net": 53816832.0,
+          "small_net": -572100048.0,
+          "leader_code": "金力永磁",
+          "leader_name": "300748",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1288",
+          "name": "金属新材料",
+          "pct": 3.7,
+          "main_net": 554840400.0,
+          "main_ratio": 4.29,
+          "super_net": 292059536.0,
+          "large_net": 262780864.0,
+          "mid_net": 117664128.0,
+          "small_net": -680847360.0,
+          "leader_code": "金力永磁",
+          "leader_name": "300748",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0451",
+          "name": "房地产开发",
+          "pct": 0.48,
+          "main_net": 565157440.0,
+          "main_ratio": 4.22,
+          "super_net": 422597232.0,
+          "large_net": 142560208.0,
+          "mid_net": -257493248.0,
+          "small_net": -307664064.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1202",
+          "name": "房地产",
+          "pct": 0.94,
+          "main_net": 659714896.0,
+          "main_ratio": 4.06,
+          "super_net": 475425328.0,
+          "large_net": 184289568.0,
+          "mid_net": -167494400.0,
+          "small_net": -492220672.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0695",
+          "name": "小金属概念",
+          "pct": 1.11,
+          "main_net": 2227253760.0,
+          "main_ratio": 2.56,
+          "super_net": 2619561984.0,
+          "large_net": -392308224.0,
+          "mid_net": -1292849152.0,
+          "small_net": -935920640.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0578",
+          "name": "稀土永磁",
+          "pct": 6.6,
+          "main_net": 2123310560.0,
+          "main_ratio": 5.61,
+          "super_net": 2063965408.0,
+          "large_net": 59345152.0,
+          "mid_net": -545208832.0,
+          "small_net": -1500939264.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0890",
+          "name": "MLCC",
+          "pct": 2.17,
+          "main_net": 2118881792.0,
+          "main_ratio": 3.76,
+          "super_net": 1430178816.0,
+          "large_net": 688702976.0,
+          "mid_net": -375075584.0,
+          "small_net": -1747543808.0,
+          "leader_code": "三环集团",
+          "leader_name": "300408",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0519",
+          "name": "稀缺资源",
+          "pct": 0.73,
+          "main_net": 1565333504.0,
+          "main_ratio": 2.94,
+          "super_net": 2059017472.0,
+          "large_net": -493683968.0,
+          "mid_net": -1134986240.0,
+          "small_net": -430347008.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0976",
+          "name": "被动元件概念",
+          "pct": 0.74,
+          "main_net": 1350004736.0,
+          "main_ratio": 3.26,
+          "super_net": 702774016.0,
+          "large_net": 647230720.0,
+          "mid_net": -185878528.0,
+          "small_net": -1166199808.0,
+          "leader_code": "三环集团",
+          "leader_name": "300408",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0855",
+          "name": "纳米银",
+          "pct": -1.53,
+          "main_net": 952457360.0,
+          "main_ratio": 9.49,
+          "super_net": 1282090688.0,
+          "large_net": -329633328.0,
+          "mid_net": -682669232.0,
+          "small_net": -269788128.0,
+          "leader_code": "超声电子",
+          "leader_name": "000823",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1052",
+          "name": "动力电池回收",
+          "pct": -0.17,
+          "main_net": 619750656.0,
+          "main_ratio": 1.89,
+          "super_net": 125932288.0,
+          "large_net": 493818368.0,
+          "mid_net": -220093696.0,
+          "small_net": -415367680.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0945",
+          "name": "装配建筑",
+          "pct": -0.02,
+          "main_net": 508880272.0,
+          "main_ratio": 3.29,
+          "super_net": 655186176.0,
+          "large_net": -146305904.0,
+          "mid_net": -389699072.0,
+          "small_net": -103026944.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK1092",
+          "name": "麒麟电池",
+          "pct": -1.7,
+          "main_net": 467536064.0,
+          "main_ratio": 3.35,
+          "super_net": -5067424.0,
+          "large_net": 472603488.0,
+          "mid_net": -311690080.0,
+          "small_net": -155845936.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0822",
+          "name": "租售同权",
+          "pct": 1.35,
+          "main_net": 477719744.0,
+          "main_ratio": 6.59,
+          "super_net": 398768384.0,
+          "large_net": 78951360.0,
+          "mid_net": -60593488.0,
+          "small_net": -417126256.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0992",
+          "name": "REITs概念",
+          "pct": 1.03,
+          "main_net": 482337280.0,
+          "main_ratio": 7.41,
+          "super_net": 417929136.0,
+          "large_net": 64408144.0,
+          "mid_net": -214644864.0,
+          "small_net": -267692416.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1670",
+          "name": "中盘价值",
+          "pct": 0.25,
+          "main_net": 492814032.0,
+          "main_ratio": 1.09,
+          "super_net": 632262352.0,
+          "large_net": -139448320.0,
+          "mid_net": -164640256.0,
+          "small_net": -351280896.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0945",
+          "name": "装配建筑",
+          "pct": -0.02,
+          "main_net": 508880272.0,
+          "main_ratio": 3.29,
+          "super_net": 655186176.0,
+          "large_net": -146305904.0,
+          "mid_net": -389699072.0,
+          "small_net": -103026944.0,
+          "leader_code": "万  科Ａ",
+          "leader_name": "000002",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1052",
+          "name": "动力电池回收",
+          "pct": -0.17,
+          "main_net": 619750656.0,
+          "main_ratio": 1.89,
+          "super_net": 125932288.0,
+          "large_net": 493818368.0,
+          "mid_net": -220093696.0,
+          "small_net": -415367680.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0855",
+          "name": "纳米银",
+          "pct": -1.53,
+          "main_net": 952457360.0,
+          "main_ratio": 9.49,
+          "super_net": 1282090688.0,
+          "large_net": -329633328.0,
+          "mid_net": -682669232.0,
+          "small_net": -269788128.0,
+          "leader_code": "超声电子",
+          "leader_name": "000823",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0976",
+          "name": "被动元件概念",
+          "pct": 0.74,
+          "main_net": 1350004736.0,
+          "main_ratio": 3.26,
+          "super_net": 702774016.0,
+          "large_net": 647230720.0,
+          "mid_net": -185878528.0,
+          "small_net": -1166199808.0,
+          "leader_code": "三环集团",
+          "leader_name": "300408",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 1005291.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "智能家居"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 912474.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云计算",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 797268.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "算力租赁",
+          "ERP概念"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "000823",
+        "name": "超声电子",
+        "pct": 597552.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "PCB概念",
+          "共封装光学(CPO)"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "002261",
+        "name": "拓维信息",
+        "pct": 562077.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为欧拉"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "002579",
+        "name": "中京电子",
+        "pct": 502450.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "共封装光学(CPO)",
+          "PCB概念"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "600186",
+        "name": "莲花控股",
+        "pct": 444596.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "东数西算(算力)",
+          "算力租赁"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 422231.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字水印",
+          "算力租赁"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "000831",
+        "name": "中国稀土",
+        "pct": 414225.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "600111",
+        "name": "北方稀土",
+        "pct": 410212.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "2026三季报预增"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "000530",
+        "name": "冰山冷热",
+        "pct": 388874.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "无人零售",
+          "冰雪产业"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 383841.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "600206",
+        "name": "有研新材",
+        "pct": 367338.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "国家大基金持股",
+          "中芯国际概念"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "600839",
+        "name": "四川长虹",
+        "pct": 366035.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "财税数字化",
+          "华为欧拉"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "300663",
+        "name": "科蓝软件",
+        "pct": 361509.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "Web3.0",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "002081",
+        "name": "金螳螂",
+        "pct": 334894.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "芯片概念",
+          "新型城镇化"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 295112.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "ChatGPT概念",
+          "国资云"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "000636",
+        "name": "风华高科",
+        "pct": 293442.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "MLCC概念",
+          "共封装光学(CPO)"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "600722",
+        "name": "金牛化工",
+        "pct": 285869.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "煤化工概念",
+          "京津冀一体化"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000889",
+        "name": "中嘉博创",
+        "pct": 284851.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "算力租赁",
+          "腾讯概念"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-11-30T17:32:56+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": -2.47,
+          "rsi30_change": -13.26
+        },
+        "chinext": {
+          "pct_change_points": -6.9,
+          "rsi30_change": -18.5
+        },
+        "star50": {
+          "pct_change_points": -9.17,
+          "rsi30_change": -17.89
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": -19.7
+    }
   }
 ]
