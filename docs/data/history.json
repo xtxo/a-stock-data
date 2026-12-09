@@ -115532,5 +115532,868 @@
       "up_ratio": 0.0,
       "emotion_score": 13.9
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-09T20:25:17+08:00",
+    "trade_date": null,
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "error": "GET failed: https://push2.eastmoney.com/api/qt/ulist.np/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.000001%2C0.399006%2C1.000688&fltt=2&invt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf17%2Cf18%2Cf15%2Cf16"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "error": "GET failed: https://push2.eastmoney.com/api/qt/ulist.np/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.000001%2C0.399006%2C1.000688&fltt=2&invt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf17%2Cf18%2Cf15%2Cf16"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "error": "GET failed: https://push2.eastmoney.com/api/qt/ulist.np/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.000001%2C0.399006%2C1.000688&fltt=2&invt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf17%2Cf18%2Cf15%2Cf16"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 53,
+      "broken": 21,
+      "limit_down": 0,
+      "seal_success_rate": 71.6,
+      "max_streak": 5,
+      "streak_leaders": [
+        {
+          "code": "002268",
+          "name": "电科网安",
+          "pct": 10.019550323486328,
+          "streak": 5,
+          "industry": "计算机设",
+          "seal_fund": 68128563.0,
+          "open_count": 5
+        },
+        {
+          "code": "000521",
+          "name": "长虹美菱",
+          "pct": 10.049423217773438,
+          "streak": 4,
+          "industry": "白色家电",
+          "seal_fund": 41359453.0,
+          "open_count": 5
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "pct": 10.058309555053711,
+          "streak": 3,
+          "industry": "酒店餐饮",
+          "seal_fund": 106048900.0,
+          "open_count": 0
+        },
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "pct": 9.991743087768555,
+          "streak": 3,
+          "industry": "非白酒",
+          "seal_fund": 14684554.0,
+          "open_count": 1
+        },
+        {
+          "code": "603040",
+          "name": "新坐标",
+          "pct": 10.0,
+          "streak": 3,
+          "industry": "汽车零部",
+          "seal_fund": 14292452.0,
+          "open_count": 3
+        },
+        {
+          "code": "002456",
+          "name": "欧菲光",
+          "pct": 10.034602165222168,
+          "streak": 2,
+          "industry": "光学光电",
+          "seal_fund": 118023149.0,
+          "open_count": 3
+        },
+        {
+          "code": "002786",
+          "name": "银宝山新",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "专用设备",
+          "seal_fund": 90280960.0,
+          "open_count": 0
+        },
+        {
+          "code": "002467",
+          "name": "二六三",
+          "pct": 9.978307723999023,
+          "streak": 2,
+          "industry": "通信服务",
+          "seal_fund": 84211995.0,
+          "open_count": 0
+        },
+        {
+          "code": "002164",
+          "name": "宁波东力",
+          "pct": 10.007974624633789,
+          "streak": 2,
+          "industry": "通用设备",
+          "seal_fund": 66472587.0,
+          "open_count": 14
+        },
+        {
+          "code": "002338",
+          "name": "奥普光电",
+          "pct": 10.00735855102539,
+          "streak": 2,
+          "industry": "军工电子",
+          "seal_fund": 66355575.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 78.9,
+      "label": "高热",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1446",
+          "name": "其他计算机设备",
+          "pct": 0.82,
+          "main_net": 1908013632.0,
+          "main_ratio": 5.35,
+          "super_net": 1905468736.0,
+          "large_net": 2544896.0,
+          "mid_net": -811098880.0,
+          "small_net": -1081771776.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0735",
+          "name": "计算机设备",
+          "pct": 0.28,
+          "main_net": 1862651904.0,
+          "main_ratio": 4.64,
+          "super_net": 1831246848.0,
+          "large_net": 31405056.0,
+          "mid_net": -783617024.0,
+          "small_net": -1071632640.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1331",
+          "name": "数字芯片设计",
+          "pct": -0.15,
+          "main_net": 913641984.0,
+          "main_ratio": 0.98,
+          "super_net": 1237583616.0,
+          "large_net": -323941632.0,
+          "mid_net": -831845376.0,
+          "small_net": -85707776.0,
+          "leader_code": "海光信息",
+          "leader_name": "688041",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1334",
+          "name": "光学元件",
+          "pct": 0.79,
+          "main_net": 624968960.0,
+          "main_ratio": 3.99,
+          "super_net": 556514928.0,
+          "large_net": 68454032.0,
+          "mid_net": -47017216.0,
+          "small_net": -606824304.0,
+          "leader_code": "欧菲光",
+          "leader_name": "002456",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1502",
+          "name": "林业Ⅲ",
+          "pct": 2.1,
+          "main_net": 539929570.0,
+          "main_ratio": 26.38,
+          "super_net": 524218402.0,
+          "large_net": 15711168.0,
+          "mid_net": -199297248.0,
+          "small_net": -340632336.0,
+          "leader_code": "平潭发展",
+          "leader_name": "000592",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1255",
+          "name": "林业Ⅱ",
+          "pct": 2.1,
+          "main_net": 539929570.0,
+          "main_ratio": 26.38,
+          "super_net": 524218402.0,
+          "large_net": 15711168.0,
+          "mid_net": -199297248.0,
+          "small_net": -340632336.0,
+          "leader_code": "平潭发展",
+          "leader_name": "000592",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1460",
+          "name": "照明设备Ⅲ",
+          "pct": -0.15,
+          "main_net": 502336229.0,
+          "main_ratio": 17.99,
+          "super_net": 582518757.0,
+          "large_net": -80182528.0,
+          "mid_net": -284789840.0,
+          "small_net": -218586800.0,
+          "leader_code": "海洋王",
+          "leader_name": "002724",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1245",
+          "name": "照明设备Ⅱ",
+          "pct": -0.15,
+          "main_net": 502336229.0,
+          "main_ratio": 17.99,
+          "super_net": 582518757.0,
+          "large_net": -80182528.0,
+          "mid_net": -284789840.0,
+          "small_net": -218586800.0,
+          "leader_code": "海洋王",
+          "leader_name": "002724",
+          "leader_pct": 0.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1593",
+          "name": "通信终端及配件",
+          "pct": -0.01,
+          "main_net": 301582128.0,
+          "main_ratio": 1.75,
+          "super_net": 410620608.0,
+          "large_net": -109038480.0,
+          "mid_net": -166198016.0,
+          "small_net": -136967936.0,
+          "leader_code": "大唐电信",
+          "leader_name": "600198",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1344",
+          "name": "产业地产",
+          "pct": 0.14,
+          "main_net": 353060992.0,
+          "main_ratio": 10.84,
+          "super_net": 330856960.0,
+          "large_net": 22204032.0,
+          "mid_net": -181842336.0,
+          "small_net": -171218656.0,
+          "leader_code": "张江高科",
+          "leader_name": "600895",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1329",
+          "name": "集成电路制造",
+          "pct": 0.78,
+          "main_net": 443289248.0,
+          "main_ratio": 2.28,
+          "super_net": 164855712.0,
+          "large_net": 278433536.0,
+          "mid_net": -124527360.0,
+          "small_net": -318761920.0,
+          "leader_code": "中芯国际",
+          "leader_name": "688981",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1448",
+          "name": "横向通用软件",
+          "pct": 1.12,
+          "main_net": 456353184.0,
+          "main_ratio": 3.27,
+          "super_net": 300071408.0,
+          "large_net": 156281776.0,
+          "mid_net": 34152192.0,
+          "small_net": -490505216.0,
+          "leader_code": "天融信",
+          "leader_name": "002212",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1460",
+          "name": "照明设备Ⅲ",
+          "pct": -0.15,
+          "main_net": 502336229.0,
+          "main_ratio": 17.99,
+          "super_net": 582518757.0,
+          "large_net": -80182528.0,
+          "mid_net": -284789840.0,
+          "small_net": -218586800.0,
+          "leader_code": "海洋王",
+          "leader_name": "002724",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1245",
+          "name": "照明设备Ⅱ",
+          "pct": -0.15,
+          "main_net": 502336229.0,
+          "main_ratio": 17.99,
+          "super_net": 582518757.0,
+          "large_net": -80182528.0,
+          "mid_net": -284789840.0,
+          "small_net": -218586800.0,
+          "leader_code": "海洋王",
+          "leader_name": "002724",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1502",
+          "name": "林业Ⅲ",
+          "pct": 2.1,
+          "main_net": 539929570.0,
+          "main_ratio": 26.38,
+          "super_net": 524218402.0,
+          "large_net": 15711168.0,
+          "mid_net": -199297248.0,
+          "small_net": -340632336.0,
+          "leader_code": "平潭发展",
+          "leader_name": "000592",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1255",
+          "name": "林业Ⅱ",
+          "pct": 2.1,
+          "main_net": 539929570.0,
+          "main_ratio": 26.38,
+          "super_net": 524218402.0,
+          "large_net": 15711168.0,
+          "mid_net": -199297248.0,
+          "small_net": -340632336.0,
+          "leader_code": "平潭发展",
+          "leader_name": "000592",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0710",
+          "name": "量子科技",
+          "pct": 1.43,
+          "main_net": 3869519360.0,
+          "main_ratio": 5.01,
+          "super_net": 3710374400.0,
+          "large_net": 159144960.0,
+          "mid_net": -2187475712.0,
+          "small_net": -1696523264.0,
+          "leader_code": "海光信息",
+          "leader_name": "688041",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1047",
+          "name": "数据安全",
+          "pct": 0.93,
+          "main_net": 2048155136.0,
+          "main_ratio": 4.43,
+          "super_net": 2569083904.0,
+          "large_net": -520928768.0,
+          "mid_net": -1235762176.0,
+          "small_net": -818098432.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0883",
+          "name": "数字货币",
+          "pct": 1.11,
+          "main_net": 1843941888.0,
+          "main_ratio": 3.94,
+          "super_net": 1868706816.0,
+          "large_net": -24764928.0,
+          "mid_net": -1080686848.0,
+          "small_net": -805199872.0,
+          "leader_code": "神州信息",
+          "leader_name": "000555",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0556",
+          "name": "移动支付",
+          "pct": 0.69,
+          "main_net": 1385329520.0,
+          "main_ratio": 3.56,
+          "super_net": 1444572528.0,
+          "large_net": -59243008.0,
+          "mid_net": -744157440.0,
+          "small_net": -641172224.0,
+          "leader_code": "大唐电信",
+          "leader_name": "600198",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1061",
+          "name": "数字经济",
+          "pct": -0.35,
+          "main_net": 1310720000.0,
+          "main_ratio": 1.43,
+          "super_net": 2757637632.0,
+          "large_net": -1446917632.0,
+          "mid_net": -1255844352.0,
+          "small_net": -95580416.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0885",
+          "name": "VPN",
+          "pct": 2.32,
+          "main_net": 1164157936.0,
+          "main_ratio": 6.83,
+          "super_net": 1072792960.0,
+          "large_net": 91364976.0,
+          "mid_net": -271047424.0,
+          "small_net": -893110528.0,
+          "leader_code": "中科曙光",
+          "leader_name": "603019",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1145",
+          "name": "机器人执行器",
+          "pct": 1.37,
+          "main_net": 1155177648.0,
+          "main_ratio": 5.3,
+          "super_net": 867686064.0,
+          "large_net": 287491584.0,
+          "mid_net": -123786240.0,
+          "small_net": -1046266368.0,
+          "leader_code": "宁波东力",
+          "leader_name": "002164",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1716",
+          "name": "反转股",
+          "pct": 1.11,
+          "main_net": 1066057776.0,
+          "main_ratio": 5.96,
+          "super_net": 1242904416.0,
+          "large_net": -176846640.0,
+          "mid_net": -539320576.0,
+          "small_net": -526737152.0,
+          "leader_code": "神州信息",
+          "leader_name": "000555",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK0923",
+          "name": "抖音概念(字节概念)",
+          "pct": -1.57,
+          "main_net": 802097664.0,
+          "main_ratio": 1.04,
+          "super_net": 993097984.0,
+          "large_net": -191000320.0,
+          "mid_net": -1069923840.0,
+          "small_net": 263152384.0,
+          "leader_code": "海光信息",
+          "leader_name": "688041",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0505",
+          "name": "中字头",
+          "pct": -0.45,
+          "main_net": 816325888.0,
+          "main_ratio": 1.61,
+          "super_net": 863437312.0,
+          "large_net": -47111424.0,
+          "mid_net": -933103616.0,
+          "small_net": 113588736.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0897",
+          "name": "IPv6",
+          "pct": 1.48,
+          "main_net": 869339424.0,
+          "main_ratio": 4.38,
+          "super_net": 1194907680.0,
+          "large_net": -325568256.0,
+          "mid_net": -117038848.0,
+          "small_net": -752300800.0,
+          "leader_code": "大唐电信",
+          "leader_name": "600198",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1139",
+          "name": "中特估",
+          "pct": 0.12,
+          "main_net": 875175936.0,
+          "main_ratio": 1.36,
+          "super_net": 1124159232.0,
+          "large_net": -248983296.0,
+          "mid_net": -1276849920.0,
+          "small_net": 401673984.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1716",
+          "name": "反转股",
+          "pct": 1.11,
+          "main_net": 1066057776.0,
+          "main_ratio": 5.96,
+          "super_net": 1242904416.0,
+          "large_net": -176846640.0,
+          "mid_net": -539320576.0,
+          "small_net": -526737152.0,
+          "leader_code": "神州信息",
+          "leader_name": "000555",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1145",
+          "name": "机器人执行器",
+          "pct": 1.37,
+          "main_net": 1155177648.0,
+          "main_ratio": 5.3,
+          "super_net": 867686064.0,
+          "large_net": 287491584.0,
+          "mid_net": -123786240.0,
+          "small_net": -1046266368.0,
+          "leader_code": "宁波东力",
+          "leader_name": "002164",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0885",
+          "name": "VPN",
+          "pct": 2.32,
+          "main_net": 1164157936.0,
+          "main_ratio": 6.83,
+          "super_net": 1072792960.0,
+          "large_net": 91364976.0,
+          "mid_net": -271047424.0,
+          "small_net": -893110528.0,
+          "leader_code": "中科曙光",
+          "leader_name": "603019",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1061",
+          "name": "数字经济",
+          "pct": -0.35,
+          "main_net": 1310720000.0,
+          "main_ratio": 1.43,
+          "super_net": 2757637632.0,
+          "large_net": -1446917632.0,
+          "mid_net": -1255844352.0,
+          "small_net": -95580416.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 887577.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 868248.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "小红书概念",
+          "快手概念"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 818048.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "002261",
+        "name": "拓维信息",
+        "pct": 757955.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为欧拉"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 726928.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "600839",
+        "name": "四川长虹",
+        "pct": 708669.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为欧拉",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 655722.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "财税数字化",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 643328.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "华为昇腾"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 580759.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字水印",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 570310.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "000555",
+        "name": "神州信息",
+        "pct": 472641.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "华为鲲鹏"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "000521",
+        "name": "长虹美菱",
+        "pct": 420567.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "高股息精选",
+          "冷链物流"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "002456",
+        "name": "欧菲光",
+        "pct": 388095.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "虚拟现实",
+          "星闪概念"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "000066",
+        "name": "中国长城",
+        "pct": 364869.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "东数西算(算力)",
+          "AI PC"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "600198",
+        "name": "大唐电信",
+        "pct": 326876.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "网络安全",
+          "智慧政务"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "000525",
+        "name": "红太阳",
+        "pct": 310642.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "草甘膦",
+          "农村电商"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "002164",
+        "name": "宁波东力",
+        "pct": 304758.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "人形机器人"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "000678",
+        "name": "襄阳轴承",
+        "pct": 296962.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "农机"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "000536",
+        "name": "华映科技",
+        "pct": 295195.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为概念",
+          "福建自贸区"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "600895",
+        "name": "张江高科",
+        "pct": 287016.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "光刻机",
+          "芯片概念"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "error: GET failed: https://push2.eastmoney.com/api/qt/ulist.np/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.000001%2C0.399006%2C1.000688&fltt=2&invt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf17%2Cf18%2Cf15%2Cf16",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-08T19:42:01+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "chinext": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "star50": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": -9.8
+    }
   }
 ]
