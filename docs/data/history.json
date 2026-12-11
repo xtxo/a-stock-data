@@ -117294,5 +117294,904 @@
       "up_ratio": 0.0,
       "emotion_score": 1.3
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-12T00:08:50+08:00",
+    "trade_date": "2026-12-11",
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3629.1,
+        "pct": -0.65,
+        "change": -23.61,
+        "volume": 558403534.0,
+        "amount": 851878483470.5,
+        "open": 3616.7,
+        "prev_close": 3652.71,
+        "high": 3634.02,
+        "low": 3604.43,
+        "rsi14_daily": 49.52,
+        "rsi14_30m": 48.29,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-11"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2316.96,
+        "pct": -0.96,
+        "change": -22.35,
+        "volume": 173531788.0,
+        "amount": 391944805816.04,
+        "open": 2274.2,
+        "prev_close": 2339.31,
+        "high": 2341.09,
+        "low": 2262.48,
+        "rsi14_daily": 43.16,
+        "rsi14_30m": 48.29,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-11"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1347.97,
+        "pct": -2.82,
+        "change": -39.17,
+        "volume": 16921513.0,
+        "amount": 134881270009.4,
+        "open": 1346.73,
+        "prev_close": 1387.14,
+        "high": 1353.99,
+        "low": 1327.82,
+        "rsi14_daily": 52.07,
+        "rsi14_30m": 43.1,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-11"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 57,
+      "broken": 15,
+      "limit_down": 0,
+      "seal_success_rate": 79.2,
+      "max_streak": 5,
+      "streak_leaders": [
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "pct": 9.98796558380127,
+          "streak": 5,
+          "industry": "酒店餐饮",
+          "seal_fund": 371787780.0,
+          "open_count": 0
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "pct": 9.992372512817383,
+          "streak": 3,
+          "industry": "旅游及景",
+          "seal_fund": 226126754.0,
+          "open_count": 0
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "pct": 10.0,
+          "streak": 3,
+          "industry": "通信设备",
+          "seal_fund": 158370331.0,
+          "open_count": 1
+        },
+        {
+          "code": "603370",
+          "name": "华新精科",
+          "pct": 10.007277488708496,
+          "streak": 3,
+          "industry": "电机Ⅱ",
+          "seal_fund": 60849694.0,
+          "open_count": 2
+        },
+        {
+          "code": "000030",
+          "name": "富奥股份",
+          "pct": 9.97304630279541,
+          "streak": 2,
+          "industry": "汽车零部",
+          "seal_fund": 300536790.0,
+          "open_count": 0
+        },
+        {
+          "code": "000530",
+          "name": "冰山冷热",
+          "pct": 9.982934951782227,
+          "streak": 2,
+          "industry": "通用设备",
+          "seal_fund": 210553960.0,
+          "open_count": 0
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "pct": 10.013531684875488,
+          "streak": 2,
+          "industry": "IT服务Ⅱ",
+          "seal_fund": 146201033.0,
+          "open_count": 0
+        },
+        {
+          "code": "002696",
+          "name": "百洋股份",
+          "pct": 10.056657791137695,
+          "streak": 2,
+          "industry": "饲料",
+          "seal_fund": 91618634.0,
+          "open_count": 0
+        },
+        {
+          "code": "000812",
+          "name": "陕西金叶",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "包装印刷",
+          "seal_fund": 84580786.0,
+          "open_count": 0
+        },
+        {
+          "code": "600712",
+          "name": "南宁百货",
+          "pct": 10.107526779174805,
+          "streak": 2,
+          "industry": "一般零售",
+          "seal_fund": 68962816.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 77.5,
+      "label": "高热",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK0428",
+          "name": "电力",
+          "pct": 1.61,
+          "main_net": 1786594032.0,
+          "main_ratio": 4.96,
+          "super_net": 873296624.0,
+          "large_net": 913297408.0,
+          "mid_net": -237178112.0,
+          "small_net": -1549415680.0,
+          "leader_code": "华电新能",
+          "leader_name": "600930",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1326",
+          "name": "半导体设备",
+          "pct": -3.7,
+          "main_net": 1751934720.0,
+          "main_ratio": 2.78,
+          "super_net": -139056128.0,
+          "large_net": 1890990848.0,
+          "mid_net": -903875328.0,
+          "small_net": -848059392.0,
+          "leader_code": "屹唐股份",
+          "leader_name": "688729",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0427",
+          "name": "公用事业",
+          "pct": 1.59,
+          "main_net": 1626731504.0,
+          "main_ratio": 4.02,
+          "super_net": 860143344.0,
+          "large_net": 766588160.0,
+          "mid_net": -231240448.0,
+          "small_net": -1394366976.0,
+          "leader_code": "华电新能",
+          "leader_name": "600930",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1033",
+          "name": "电池",
+          "pct": 0.72,
+          "main_net": 1464950352.0,
+          "main_ratio": 3.75,
+          "super_net": 466133072.0,
+          "large_net": 998817280.0,
+          "mid_net": 88412160.0,
+          "small_net": -1566040576.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1303",
+          "name": "锂电池",
+          "pct": 0.25,
+          "main_net": 1227257680.0,
+          "main_ratio": 5.31,
+          "super_net": 357455952.0,
+          "large_net": 869801728.0,
+          "mid_net": 3698432.0,
+          "small_net": -1231626240.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1200",
+          "name": "电力设备",
+          "pct": 0.33,
+          "main_net": 1157756416.0,
+          "main_ratio": 1.2,
+          "super_net": 523181312.0,
+          "large_net": 634575104.0,
+          "mid_net": -280878848.0,
+          "small_net": -894866688.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1374",
+          "name": "风力发电",
+          "pct": 1.62,
+          "main_net": 810238624.0,
+          "main_ratio": 12.99,
+          "super_net": 327705824.0,
+          "large_net": 482532800.0,
+          "mid_net": -240908352.0,
+          "small_net": -569330272.0,
+          "leader_code": "华电新能",
+          "leader_name": "600930",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0436",
+          "name": "纺织服饰",
+          "pct": 1.44,
+          "main_net": 737537776.0,
+          "main_ratio": 5.44,
+          "super_net": 94412976.0,
+          "large_net": 643124800.0,
+          "mid_net": -11938816.0,
+          "small_net": -726834688.0,
+          "leader_code": "雅戈尔",
+          "leader_name": "600177",
+          "leader_pct": 1.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1377",
+          "name": "火力发电",
+          "pct": 1.49,
+          "main_net": 658305344.0,
+          "main_ratio": 5.14,
+          "super_net": 167203376.0,
+          "large_net": 491101968.0,
+          "mid_net": 160439680.0,
+          "small_net": -818745120.0,
+          "leader_code": "华电辽能",
+          "leader_name": "600396",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1225",
+          "name": "服装家纺",
+          "pct": 1.84,
+          "main_net": 671348992.0,
+          "main_ratio": 8.86,
+          "super_net": -14394464.0,
+          "large_net": 685743456.0,
+          "mid_net": -107684224.0,
+          "small_net": -565456544.0,
+          "leader_code": "雅戈尔",
+          "leader_name": "600177",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1206",
+          "name": "基础化工",
+          "pct": 0.47,
+          "main_net": 675475760.0,
+          "main_ratio": 1.07,
+          "super_net": 622867504.0,
+          "large_net": 52608256.0,
+          "mid_net": -667957248.0,
+          "small_net": -34142976.0,
+          "leader_code": "红太阳",
+          "leader_name": "000525",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0481",
+          "name": "汽车零部件",
+          "pct": 0.62,
+          "main_net": 704095792.0,
+          "main_ratio": 1.59,
+          "super_net": 374096688.0,
+          "large_net": 329999104.0,
+          "mid_net": -57989888.0,
+          "small_net": -673646848.0,
+          "leader_code": "拓普集团",
+          "leader_name": "601689",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0436",
+          "name": "纺织服饰",
+          "pct": 1.44,
+          "main_net": 737537776.0,
+          "main_ratio": 5.44,
+          "super_net": 94412976.0,
+          "large_net": 643124800.0,
+          "mid_net": -11938816.0,
+          "small_net": -726834688.0,
+          "leader_code": "雅戈尔",
+          "leader_name": "600177",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1374",
+          "name": "风力发电",
+          "pct": 1.62,
+          "main_net": 810238624.0,
+          "main_ratio": 12.99,
+          "super_net": 327705824.0,
+          "large_net": 482532800.0,
+          "mid_net": -240908352.0,
+          "small_net": -569330272.0,
+          "leader_code": "华电新能",
+          "leader_name": "600930",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1200",
+          "name": "电力设备",
+          "pct": 0.33,
+          "main_net": 1157756416.0,
+          "main_ratio": 1.2,
+          "super_net": 523181312.0,
+          "large_net": 634575104.0,
+          "mid_net": -280878848.0,
+          "small_net": -894866688.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1303",
+          "name": "锂电池",
+          "pct": 0.25,
+          "main_net": 1227257680.0,
+          "main_ratio": 5.31,
+          "super_net": 357455952.0,
+          "large_net": 869801728.0,
+          "mid_net": 3698432.0,
+          "small_net": -1231626240.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0812",
+          "name": "贬值受益",
+          "pct": 0.92,
+          "main_net": 4086854400.0,
+          "main_ratio": 4.64,
+          "super_net": 1341170176.0,
+          "large_net": 2745684224.0,
+          "mid_net": -4688349952.0,
+          "small_net": 649138432.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1750",
+          "name": "2026中报扭亏",
+          "pct": 0.59,
+          "main_net": 3384165376.0,
+          "main_ratio": 4.13,
+          "super_net": 1050647296.0,
+          "large_net": 2333518080.0,
+          "mid_net": -3575174656.0,
+          "small_net": 193104128.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1695",
+          "name": "私募重仓",
+          "pct": -0.25,
+          "main_net": 2291770368.0,
+          "main_ratio": 2.06,
+          "super_net": -468937216.0,
+          "large_net": 2760707584.0,
+          "mid_net": -1237622528.0,
+          "small_net": -1093992960.0,
+          "leader_code": "屹唐股份",
+          "leader_name": "688729",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0501",
+          "name": "次新股",
+          "pct": -0.46,
+          "main_net": 2259055616.0,
+          "main_ratio": 4.01,
+          "super_net": 344637952.0,
+          "large_net": 1914417664.0,
+          "mid_net": -2975150336.0,
+          "small_net": 627379200.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1690",
+          "name": "基金增仓",
+          "pct": 0.22,
+          "main_net": 2173932032.0,
+          "main_ratio": 1.46,
+          "super_net": 995045120.0,
+          "large_net": 1178886912.0,
+          "mid_net": -2866383360.0,
+          "small_net": 672152576.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1757",
+          "name": "2026三季报扭亏",
+          "pct": -1.53,
+          "main_net": 2056762880.0,
+          "main_ratio": 6.37,
+          "super_net": 585944832.0,
+          "large_net": 1470818048.0,
+          "mid_net": -2594728960.0,
+          "small_net": 535962368.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0825",
+          "name": "新零售",
+          "pct": 2.02,
+          "main_net": 1872486144.0,
+          "main_ratio": 3.78,
+          "super_net": 1680521216.0,
+          "large_net": 191964928.0,
+          "mid_net": -484725504.0,
+          "small_net": -1389551872.0,
+          "leader_code": "金健米业",
+          "leader_name": "600127",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1686",
+          "name": "保险新进",
+          "pct": -0.6,
+          "main_net": 1867284736.0,
+          "main_ratio": 1.77,
+          "super_net": 610739712.0,
+          "large_net": 1256545024.0,
+          "mid_net": -1401054976.0,
+          "small_net": -466229760.0,
+          "leader_code": "中际旭创",
+          "leader_name": "300308",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK1734",
+          "name": "减持计划",
+          "pct": 0.13,
+          "main_net": 934454784.0,
+          "main_ratio": 1.13,
+          "super_net": -499277568.0,
+          "large_net": 1433732352.0,
+          "mid_net": -179582208.0,
+          "small_net": -800890624.0,
+          "leader_code": "中科飞测",
+          "leader_name": "688361",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1145",
+          "name": "机器人执行器",
+          "pct": 0.38,
+          "main_net": 994162560.0,
+          "main_ratio": 4.66,
+          "super_net": 356835200.0,
+          "large_net": 637327360.0,
+          "mid_net": -127216896.0,
+          "small_net": -870390528.0,
+          "leader_code": "拓普集团",
+          "leader_name": "601689",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0535",
+          "name": "QFII重仓",
+          "pct": 0.44,
+          "main_net": 1176093440.0,
+          "main_ratio": 0.59,
+          "super_net": 1037750016.0,
+          "large_net": 138343424.0,
+          "mid_net": -3846967040.0,
+          "small_net": 2699898368.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1177",
+          "name": "荣耀概念",
+          "pct": -1.77,
+          "main_net": 1399604480.0,
+          "main_ratio": 3.06,
+          "super_net": 173995008.0,
+          "large_net": 1225609472.0,
+          "mid_net": -3219508992.0,
+          "small_net": 1819904512.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1686",
+          "name": "保险新进",
+          "pct": -0.6,
+          "main_net": 1867284736.0,
+          "main_ratio": 1.77,
+          "super_net": 610739712.0,
+          "large_net": 1256545024.0,
+          "mid_net": -1401054976.0,
+          "small_net": -466229760.0,
+          "leader_code": "中际旭创",
+          "leader_name": "300308",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0825",
+          "name": "新零售",
+          "pct": 2.02,
+          "main_net": 1872486144.0,
+          "main_ratio": 3.78,
+          "super_net": 1680521216.0,
+          "large_net": 191964928.0,
+          "mid_net": -484725504.0,
+          "small_net": -1389551872.0,
+          "leader_code": "金健米业",
+          "leader_name": "600127",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1757",
+          "name": "2026三季报扭亏",
+          "pct": -1.53,
+          "main_net": 2056762880.0,
+          "main_ratio": 6.37,
+          "super_net": 585944832.0,
+          "large_net": 1470818048.0,
+          "mid_net": -2594728960.0,
+          "small_net": 535962368.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1690",
+          "name": "基金增仓",
+          "pct": 0.22,
+          "main_net": 2173932032.0,
+          "main_ratio": 1.46,
+          "super_net": 995045120.0,
+          "large_net": 1178886912.0,
+          "mid_net": -2866383360.0,
+          "small_net": 672152576.0,
+          "leader_code": "长鑫科技",
+          "leader_name": "688825",
+          "leader_pct": 1.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 383932.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 381922.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 350356.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 335689.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "688130",
+        "name": "晶华微",
+        "pct": 297342.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "芯片概念",
+          "机器人概念"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 274609.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "002685",
+        "name": "华东重机",
+        "pct": 263010.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "新型工业化",
+          "传感器"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "600839",
+        "name": "四川长虹",
+        "pct": 248980.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为欧拉",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "000530",
+        "name": "冰山冷热",
+        "pct": 246118.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "无人零售",
+          "冰雪产业"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "000521",
+        "name": "长虹美菱",
+        "pct": 221646.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "高股息精选",
+          "血氧仪"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002261",
+        "name": "拓维信息",
+        "pct": 207410.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为盘古",
+          "华为昇腾"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "600797",
+        "name": "浙大网新",
+        "pct": 205283.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "华为昇腾"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 164573.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "002432",
+        "name": "九安医疗",
+        "pct": 161662.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "血氧仪",
+          "智能穿戴"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "000525",
+        "name": "红太阳",
+        "pct": 160470.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "草甘膦",
+          "NMN概念"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 158811.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 158062.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "600467",
+        "name": "好当家",
+        "pct": 151691.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "中韩自贸区",
+          "预制菜"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 141750.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000066",
+        "name": "中国长城",
+        "pct": 133275.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "国产操作系统"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-10T23:08:04+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": -1.14,
+          "rsi30_change": -8.3
+        },
+        "chinext": {
+          "pct_change_points": -2.48,
+          "rsi30_change": -0.97
+        },
+        "star50": {
+          "pct_change_points": -3.26,
+          "rsi30_change": -7.48
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": -2.7
+    }
   }
 ]
