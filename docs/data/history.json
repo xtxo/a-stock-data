@@ -123774,5 +123774,895 @@
       "up_ratio": null,
       "emotion_score": null
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-22T00:42:03+08:00",
+    "trade_date": "2026-12-21",
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3624.26,
+        "pct": 0.12,
+        "change": 4.52,
+        "volume": 414757263.0,
+        "amount": 616421182608.3,
+        "open": 3613.73,
+        "prev_close": 3619.74,
+        "high": 3635.61,
+        "low": 3613.73,
+        "rsi14_daily": 49.02,
+        "rsi14_30m": 49.68,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-21"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2365.32,
+        "pct": 1.15,
+        "change": 26.93,
+        "volume": 174107212.0,
+        "amount": 346559608643.79,
+        "open": 2343.98,
+        "prev_close": 2338.39,
+        "high": 2383.01,
+        "low": 2343.66,
+        "rsi14_daily": 47.49,
+        "rsi14_30m": 53.09,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-21"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1329.98,
+        "pct": -1.04,
+        "change": -13.92,
+        "volume": 9781668.0,
+        "amount": 79436318669.6,
+        "open": 1340.52,
+        "prev_close": 1343.9,
+        "high": 1348.73,
+        "low": 1329.88,
+        "rsi14_daily": 49.61,
+        "rsi14_30m": 41.17,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-21"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 86,
+      "broken": 31,
+      "limit_down": 0,
+      "seal_success_rate": 73.5,
+      "max_streak": 4,
+      "streak_leaders": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "pct": 10.029717445373535,
+          "streak": 4,
+          "industry": "消费电子",
+          "seal_fund": 40553971.0,
+          "open_count": 18
+        },
+        {
+          "code": "002583",
+          "name": "海能达",
+          "pct": 10.04878044128418,
+          "streak": 3,
+          "industry": "通信设备",
+          "seal_fund": 594997214.0,
+          "open_count": 0
+        },
+        {
+          "code": "002368",
+          "name": "太极股份",
+          "pct": 9.98603343963623,
+          "streak": 3,
+          "industry": "IT服务Ⅱ",
+          "seal_fund": 186949696.0,
+          "open_count": 0
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "pct": 10.059171676635742,
+          "streak": 3,
+          "industry": "房地产开",
+          "seal_fund": 128401234.0,
+          "open_count": 0
+        },
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "pct": 10.008627891540527,
+          "streak": 3,
+          "industry": "照明设备",
+          "seal_fund": 62659875.0,
+          "open_count": 1
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "pct": 10.055866241455078,
+          "streak": 3,
+          "industry": "家电零部",
+          "seal_fund": 10868627.0,
+          "open_count": 3
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "pct": 10.026738166809082,
+          "streak": 2,
+          "industry": "旅游及景",
+          "seal_fund": 163303676.0,
+          "open_count": 2
+        },
+        {
+          "code": "000796",
+          "name": "凯撒旅业",
+          "pct": 10.059171676635742,
+          "streak": 2,
+          "industry": "旅游及景",
+          "seal_fund": 108273360.0,
+          "open_count": 0
+        },
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "pct": 9.966499328613281,
+          "streak": 2,
+          "industry": "农化制品",
+          "seal_fund": 48872643.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 82.6,
+      "label": "高热",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1207",
+          "name": "计算机",
+          "pct": 5.35,
+          "main_net": 10556336640.0,
+          "main_ratio": 7.09,
+          "super_net": 8677310208.0,
+          "large_net": 1879026432.0,
+          "mid_net": -5495934464.0,
+          "small_net": -4772772352.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0737",
+          "name": "软件开发",
+          "pct": 6.87,
+          "main_net": 5159718144.0,
+          "main_ratio": 8.82,
+          "super_net": 4014689024.0,
+          "large_net": 1145029120.0,
+          "mid_net": -2461407744.0,
+          "small_net": -2634286848.0,
+          "leader_code": "三六零",
+          "leader_name": "601360",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0486",
+          "name": "传媒",
+          "pct": 4.26,
+          "main_net": 4342511040.0,
+          "main_ratio": 9.12,
+          "super_net": 3640966080.0,
+          "large_net": 701544960.0,
+          "mid_net": -2642969088.0,
+          "small_net": -1666882816.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1448",
+          "name": "横向通用软件",
+          "pct": 10.06,
+          "main_net": 3318677984.0,
+          "main_ratio": 11.79,
+          "super_net": 2666401760.0,
+          "large_net": 652276224.0,
+          "mid_net": -1493863168.0,
+          "small_net": -1824814848.0,
+          "leader_code": "三六零",
+          "leader_name": "601360",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1444",
+          "name": "IT服务Ⅲ",
+          "pct": 4.51,
+          "main_net": 2998413056.0,
+          "main_ratio": 5.21,
+          "super_net": 2649513472.0,
+          "large_net": 348899584.0,
+          "mid_net": -2040526592.0,
+          "small_net": -773740288.0,
+          "leader_code": "浙大网新",
+          "leader_name": "600797",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1238",
+          "name": "IT服务Ⅱ",
+          "pct": 4.51,
+          "main_net": 2998413056.0,
+          "main_ratio": 5.21,
+          "super_net": 2649513472.0,
+          "large_net": 348899584.0,
+          "mid_net": -2040526592.0,
+          "small_net": -773740288.0,
+          "leader_code": "浙大网新",
+          "leader_name": "600797",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1220",
+          "name": "广告营销",
+          "pct": 5.0,
+          "main_net": 2502854608.0,
+          "main_ratio": 16.44,
+          "super_net": 2340224480.0,
+          "large_net": 162630128.0,
+          "mid_net": -1156025712.0,
+          "small_net": -1346829056.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1037",
+          "name": "消费电子",
+          "pct": 2.48,
+          "main_net": 2485485104.0,
+          "main_ratio": 6.03,
+          "super_net": 1990374960.0,
+          "large_net": 495110144.0,
+          "mid_net": -1120128000.0,
+          "small_net": -1360768000.0,
+          "leader_code": "蓝思科技",
+          "leader_name": "300433",
+          "leader_pct": 0.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1446",
+          "name": "其他计算机设备",
+          "pct": 3.8,
+          "main_net": 2150905200.0,
+          "main_ratio": 7.38,
+          "super_net": 1786466416.0,
+          "large_net": 364438784.0,
+          "mid_net": -879723520.0,
+          "small_net": -1261665792.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1338",
+          "name": "消费电子零部件及组装",
+          "pct": 2.53,
+          "main_net": 2324268560.0,
+          "main_ratio": 6.53,
+          "super_net": 1647930128.0,
+          "large_net": 676338432.0,
+          "mid_net": -991404288.0,
+          "small_net": -1328396544.0,
+          "leader_code": "蓝思科技",
+          "leader_name": "300433",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0735",
+          "name": "计算机设备",
+          "pct": 4.17,
+          "main_net": 2398205664.0,
+          "main_ratio": 7.3,
+          "super_net": 2013107936.0,
+          "large_net": 385097728.0,
+          "mid_net": -994000384.0,
+          "small_net": -1364744960.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1293",
+          "name": "营销代理",
+          "pct": 5.26,
+          "main_net": 2481857408.0,
+          "main_ratio": 16.92,
+          "super_net": 2351327600.0,
+          "large_net": 130529808.0,
+          "mid_net": -1143349328.0,
+          "small_net": -1338507984.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1037",
+          "name": "消费电子",
+          "pct": 2.48,
+          "main_net": 2485485104.0,
+          "main_ratio": 6.03,
+          "super_net": 1990374960.0,
+          "large_net": 495110144.0,
+          "mid_net": -1120128000.0,
+          "small_net": -1360768000.0,
+          "leader_code": "蓝思科技",
+          "leader_name": "300433",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1220",
+          "name": "广告营销",
+          "pct": 5.0,
+          "main_net": 2502854608.0,
+          "main_ratio": 16.44,
+          "super_net": 2340224480.0,
+          "large_net": 162630128.0,
+          "mid_net": -1156025712.0,
+          "small_net": -1346829056.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1444",
+          "name": "IT服务Ⅲ",
+          "pct": 4.51,
+          "main_net": 2998413056.0,
+          "main_ratio": 5.21,
+          "super_net": 2649513472.0,
+          "large_net": 348899584.0,
+          "mid_net": -2040526592.0,
+          "small_net": -773740288.0,
+          "leader_code": "浙大网新",
+          "leader_name": "600797",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1238",
+          "name": "IT服务Ⅱ",
+          "pct": 4.51,
+          "main_net": 2998413056.0,
+          "main_ratio": 5.21,
+          "super_net": 2649513472.0,
+          "large_net": 348899584.0,
+          "mid_net": -2040526592.0,
+          "small_net": -773740288.0,
+          "leader_code": "浙大网新",
+          "leader_name": "600797",
+          "leader_pct": 1.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0596",
+          "name": "融资融券",
+          "pct": 2.11,
+          "main_net": 19998310400.0,
+          "main_ratio": 1.69,
+          "super_net": 17090834432.0,
+          "large_net": 2907475968.0,
+          "mid_net": -16704765952.0,
+          "small_net": -2689040384.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0804",
+          "name": "深股通",
+          "pct": 2.25,
+          "main_net": 18603434496.0,
+          "main_ratio": 2.84,
+          "super_net": 16407319040.0,
+          "large_net": 2196115456.0,
+          "mid_net": -14263238656.0,
+          "small_net": -4340195328.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0867",
+          "name": "富时罗素",
+          "pct": 1.55,
+          "main_net": 14909005568.0,
+          "main_ratio": 2.54,
+          "super_net": 11607154432.0,
+          "large_net": 3301851136.0,
+          "mid_net": -9000165376.0,
+          "small_net": -5908836352.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0854",
+          "name": "华为概念",
+          "pct": 3.31,
+          "main_net": 14258661632.0,
+          "main_ratio": 4.49,
+          "super_net": 11957795072.0,
+          "large_net": 2300866560.0,
+          "mid_net": -8658542592.0,
+          "small_net": -5471252480.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0800",
+          "name": "人工智能",
+          "pct": 3.75,
+          "main_net": 13515563264.0,
+          "main_ratio": 4.42,
+          "super_net": 10791109376.0,
+          "large_net": 2724453888.0,
+          "mid_net": -8002281472.0,
+          "small_net": -5205983232.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0568",
+          "name": "深成500",
+          "pct": 1.6,
+          "main_net": 10958350336.0,
+          "main_ratio": 3.13,
+          "super_net": 9636956160.0,
+          "large_net": 1321394176.0,
+          "mid_net": -7316566016.0,
+          "small_net": -3641782272.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1090",
+          "name": "机器人概念",
+          "pct": 2.73,
+          "main_net": 10334878720.0,
+          "main_ratio": 3.57,
+          "super_net": 8279146496.0,
+          "large_net": 2055732224.0,
+          "mid_net": -7235608576.0,
+          "small_net": -2993373184.0,
+          "leader_code": "蓝色光标",
+          "leader_name": "300058",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1629",
+          "name": "AI应用",
+          "pct": 4.85,
+          "main_net": 10154702336.0,
+          "main_ratio": 7.74,
+          "super_net": 8925511168.0,
+          "large_net": 1229191168.0,
+          "mid_net": -5889985792.0,
+          "small_net": -4010865664.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK1689",
+          "name": "基金减仓",
+          "pct": 1.81,
+          "main_net": 9355206656.0,
+          "main_ratio": 1.36,
+          "super_net": 6910332928.0,
+          "large_net": 2444873728.0,
+          "mid_net": -7066267648.0,
+          "small_net": -2074337280.0,
+          "leader_code": "九安医疗",
+          "leader_name": "002432",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0879",
+          "name": "标准普尔",
+          "pct": 1.19,
+          "main_net": 9632713472.0,
+          "main_ratio": 2.28,
+          "super_net": 8098786048.0,
+          "large_net": 1533927424.0,
+          "mid_net": -5876903936.0,
+          "small_net": -3755814912.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0634",
+          "name": "大数据",
+          "pct": 4.67,
+          "main_net": 9642683648.0,
+          "main_ratio": 6.83,
+          "super_net": 8512366336.0,
+          "large_net": 1130317312.0,
+          "mid_net": -5265060608.0,
+          "small_net": -4331402496.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1673",
+          "name": "破增发价股",
+          "pct": 2.18,
+          "main_net": 10019330560.0,
+          "main_ratio": 4.45,
+          "super_net": 9816130304.0,
+          "large_net": 203200256.0,
+          "mid_net": -7571352576.0,
+          "small_net": -2425593856.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1629",
+          "name": "AI应用",
+          "pct": 4.85,
+          "main_net": 10154702336.0,
+          "main_ratio": 7.74,
+          "super_net": 8925511168.0,
+          "large_net": 1229191168.0,
+          "mid_net": -5889985792.0,
+          "small_net": -4010865664.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1090",
+          "name": "机器人概念",
+          "pct": 2.73,
+          "main_net": 10334878720.0,
+          "main_ratio": 3.57,
+          "super_net": 8279146496.0,
+          "large_net": 2055732224.0,
+          "mid_net": -7235608576.0,
+          "small_net": -2993373184.0,
+          "leader_code": "蓝色光标",
+          "leader_name": "300058",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0568",
+          "name": "深成500",
+          "pct": 1.6,
+          "main_net": 10958350336.0,
+          "main_ratio": 3.13,
+          "super_net": 9636956160.0,
+          "large_net": 1321394176.0,
+          "mid_net": -7316566016.0,
+          "small_net": -3641782272.0,
+          "leader_code": "中国长城",
+          "leader_name": "000066",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0800",
+          "name": "人工智能",
+          "pct": 3.75,
+          "main_net": 13515563264.0,
+          "main_ratio": 4.42,
+          "super_net": 10791109376.0,
+          "large_net": 2724453888.0,
+          "mid_net": -8002281472.0,
+          "small_net": -5205983232.0,
+          "leader_code": "利欧股份",
+          "leader_name": "002131",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "603360",
+        "name": "百傲化学",
+        "pct": 760091.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "光刻机",
+          "芯片概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 418118.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 357497.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 332793.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "000066",
+        "name": "中国长城",
+        "pct": 300760.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "国产操作系统"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "601360",
+        "name": "三六零",
+        "pct": 293554.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "国产操作系统",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "600797",
+        "name": "浙大网新",
+        "pct": 283550.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "华为昇腾"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002045",
+        "name": "国光电器",
+        "pct": 261661.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "智能音箱",
+          "元宇宙"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 258665.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 247413.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002368",
+        "name": "太极股份",
+        "pct": 234387.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "DRG/DIP",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 211618.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "小红书概念",
+          "快手概念"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "000656",
+        "name": "金科股份",
+        "pct": 210642.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "托育服务",
+          "物业管理"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 203885.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 203706.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 194967.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 182030.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "002724",
+        "name": "海洋王",
+        "pct": 180892.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "军工",
+          "无人机"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "002432",
+        "name": "九安医疗",
+        "pct": 175763.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "血氧仪",
+          "智能穿戴"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000555",
+        "name": "神州信息",
+        "pct": 165576.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-21T14:58:29+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "chinext": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "star50": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        }
+      },
+      "up_ratio": null,
+      "emotion_score": null
+    }
   }
 ]
