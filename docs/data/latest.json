@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:22:28+08:00",
+  "generated_at": "2026-12-22T23:14:07+08:00",
   "trade_date": "2026-12-22",
   "is_trading_day": true,
   "market_phase": "收盘后",
@@ -18,7 +18,7 @@
       "high": 3627.82,
       "low": 3595.26,
       "rsi14_daily": 45.24,
-      "rsi14_30m": 34.77,
+      "rsi14_30m": 34.78,
       "rsi_alerts": [],
       "latest_kline_date": "2026-12-22"
     },
@@ -119,6 +119,33 @@
         "open_count": 0
       },
       {
+        "code": "603293",
+        "name": "埃泰克",
+        "pct": 10.00971794128418,
+        "streak": 2,
+        "industry": "汽车零部",
+        "seal_fund": 64565261.0,
+        "open_count": 1
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "pct": 9.996979713439941,
+        "streak": 2,
+        "industry": "燃气Ⅱ",
+        "seal_fund": 34158318.0,
+        "open_count": 8
+      },
+      {
+        "code": "603777",
+        "name": "来伊份",
+        "pct": 10.00758171081543,
+        "streak": 2,
+        "industry": "休闲食品",
+        "seal_fund": 32782443.0,
+        "open_count": 1
+      },
+      {
         "code": "000525",
         "name": "红太阳",
         "pct": 9.981851577758789,
@@ -133,35 +160,8 @@
         "pct": 10.03184700012207,
         "streak": 2,
         "industry": "军工电子",
-        "seal_fund": 6625308.0,
+        "seal_fund": 28597822.0,
         "open_count": 2
-      },
-      {
-        "code": "603777",
-        "name": "来伊份",
-        "pct": 10.00758171081543,
-        "streak": 2,
-        "industry": "休闲食品",
-        "seal_fund": 3295221.0,
-        "open_count": 1
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "pct": 9.996979713439941,
-        "streak": 2,
-        "industry": "燃气Ⅱ",
-        "seal_fund": 2057730.0,
-        "open_count": 8
-      },
-      {
-        "code": "603293",
-        "name": "埃泰克",
-        "pct": 10.00971794128418,
-        "streak": 2,
-        "industry": "汽车零部",
-        "seal_fund": 1242936.0,
-        "open_count": 1
       }
     ]
   },
@@ -631,21 +631,21 @@
   "hot_stocks": [
     {
       "rank": 1,
-      "code": "002467",
-      "name": "二六三",
-      "pct": 1013215.0,
+      "code": "000158",
+      "name": "常山北明",
+      "pct": 549449.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "云办公",
-        "Web3.0"
+        "华为昇腾",
+        "华为盘古"
       ]
     },
     {
       "rank": 2,
       "code": "002086",
       "name": "东方海洋",
-      "pct": 850453.0,
+      "pct": 521453.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -657,7 +657,7 @@
       "rank": 3,
       "code": "002583",
       "name": "海能达",
-      "pct": 790652.0,
+      "pct": 514259.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -667,57 +667,21 @@
     },
     {
       "rank": 4,
-      "code": "000158",
-      "name": "常山北明",
-      "pct": 617046.0,
+      "code": "002467",
+      "name": "二六三",
+      "pct": 488166.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "华为昇腾",
-        "华为盘古"
+        "云办公",
+        "Web3.0"
       ]
     },
     {
       "rank": 5,
-      "code": "601360",
-      "name": "三六零",
-      "pct": 588376.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "国产操作系统",
-        "数据安全"
-      ]
-    },
-    {
-      "rank": 6,
-      "code": "000888",
-      "name": "峨眉山A",
-      "pct": 558903.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "冰雪产业",
-        "啤酒概念"
-      ]
-    },
-    {
-      "rank": 7,
-      "code": "002368",
-      "name": "太极股份",
-      "pct": 516798.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "DRG/DIP",
-        "财税数字化"
-      ]
-    },
-    {
-      "rank": 8,
       "code": "002242",
       "name": "九阳股份",
-      "pct": 491223.0,
+      "pct": 408537.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -726,10 +690,10 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "code": "002642",
       "name": "荣联科技",
-      "pct": 490298.0,
+      "pct": 404829.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -738,10 +702,46 @@
       ]
     },
     {
+      "rank": 7,
+      "code": "600410",
+      "name": "华胜天成",
+      "pct": 367170.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "华为鲲鹏",
+        "网络安全"
+      ]
+    },
+    {
+      "rank": 8,
+      "code": "000888",
+      "name": "峨眉山A",
+      "pct": 356332.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "冰雪产业",
+        "啤酒概念"
+      ]
+    },
+    {
+      "rank": 9,
+      "code": "000721",
+      "name": "西安饮食",
+      "pct": 352136.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "预制菜",
+        "职业教育"
+      ]
+    },
+    {
       "rank": 10,
       "code": "002268",
       "name": "电科网安",
-      "pct": 483492.0,
+      "pct": 323490.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -751,57 +751,9 @@
     },
     {
       "rank": 11,
-      "code": "000066",
-      "name": "中国长城",
-      "pct": 451213.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "量子科技",
-        "国产操作系统"
-      ]
-    },
-    {
-      "rank": 12,
-      "code": "600410",
-      "name": "华胜天成",
-      "pct": 400169.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "华为鲲鹏",
-        "网络安全"
-      ]
-    },
-    {
-      "rank": 13,
-      "code": "600797",
-      "name": "浙大网新",
-      "pct": 397852.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "华为鲲鹏",
-        "华为昇腾"
-      ]
-    },
-    {
-      "rank": 14,
-      "code": "000721",
-      "name": "西安饮食",
-      "pct": 396235.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "预制菜",
-        "职业教育"
-      ]
-    },
-    {
-      "rank": 15,
       "code": "000678",
       "name": "襄阳轴承",
-      "pct": 365885.0,
+      "pct": 297266.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -810,34 +762,22 @@
       ]
     },
     {
-      "rank": 16,
-      "code": "600171",
-      "name": "上海贝岭",
-      "pct": 359625.0,
+      "rank": 12,
+      "code": "002368",
+      "name": "太极股份",
+      "pct": 265666.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "MCU芯片",
-        "汽车芯片"
+        "DRG/DIP",
+        "财税数字化"
       ]
     },
     {
-      "rank": 17,
-      "code": "600376",
-      "name": "首开股份",
-      "pct": 321641.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "物业管理",
-        "租售同权"
-      ]
-    },
-    {
-      "rank": 18,
+      "rank": 13,
       "code": "002724",
       "name": "海洋王",
-      "pct": 319181.0,
+      "pct": 249945.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -846,27 +786,87 @@
       ]
     },
     {
-      "rank": 19,
-      "code": "000796",
-      "name": "凯撒旅业",
-      "pct": 307849.0,
+      "rank": 14,
+      "code": "000066",
+      "name": "中国长城",
+      "pct": 227357.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "免税店",
-        "海南自贸区"
+        "量子科技",
+        "国产操作系统"
       ]
     },
     {
-      "rank": 20,
+      "rank": 15,
+      "code": "601360",
+      "name": "三六零",
+      "pct": 226554.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "国产操作系统",
+        "数据安全"
+      ]
+    },
+    {
+      "rank": 16,
+      "code": "600797",
+      "name": "浙大网新",
+      "pct": 221706.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "华为鲲鹏",
+        "华为昇腾"
+      ]
+    },
+    {
+      "rank": 17,
       "code": "002685",
       "name": "华东重机",
-      "pct": 305808.0,
+      "pct": 214456.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
         "新型工业化",
         "传感器"
+      ]
+    },
+    {
+      "rank": 18,
+      "code": "000656",
+      "name": "金科股份",
+      "pct": 209184.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "托育服务",
+        "物业管理"
+      ]
+    },
+    {
+      "rank": 19,
+      "code": "002045",
+      "name": "国光电器",
+      "pct": 204990.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "智能音箱",
+        "元宇宙"
+      ]
+    },
+    {
+      "rank": 20,
+      "code": "000525",
+      "name": "红太阳",
+      "pct": 200433.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "草甘膦",
+        "NMN概念"
       ]
     }
   ],
@@ -878,22 +878,22 @@
     "hot_list": "ok"
   },
   "vs_1h": {
-    "reference_at": "2026-12-22T00:42:03+08:00",
+    "reference_at": "2026-12-22T15:22:28+08:00",
     "indices": {
       "shanghai": {
-        "pct_change_points": -0.7,
-        "rsi30_change": -14.91
+        "pct_change_points": 0.0,
+        "rsi30_change": 0.01
       },
       "chinext": {
-        "pct_change_points": -4.55,
-        "rsi30_change": -25.51
+        "pct_change_points": 0.0,
+        "rsi30_change": 0.0
       },
       "star50": {
-        "pct_change_points": -2.69,
-        "rsi30_change": -20.12
+        "pct_change_points": 0.0,
+        "rsi30_change": 0.0
       }
     },
     "up_ratio": 0.0,
-    "emotion_score": -13.9
+    "emotion_score": 0.0
   }
 }
