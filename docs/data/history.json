@@ -126462,5 +126462,863 @@
       "up_ratio": 0.0,
       "emotion_score": 0.0
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-23T14:56:00+08:00",
+    "trade_date": "2026-12-23",
+    "is_trading_day": true,
+    "market_phase": "下午交易",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3577.1,
+        "pct": -0.72,
+        "change": -25.96,
+        "volume": 386845045.0,
+        "amount": 579714455720.9,
+        "open": 3592.74,
+        "prev_close": 3603.06,
+        "high": 3606.91,
+        "low": 3568.37,
+        "rsi14_daily": 41.01,
+        "rsi14_30m": 23.1,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-23"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2227.38,
+        "pct": -2.51,
+        "change": -57.46,
+        "volume": 149168191.0,
+        "amount": 320635993783.93,
+        "open": 2286.33,
+        "prev_close": 2284.84,
+        "high": 2290.3,
+        "low": 2222.1,
+        "rsi14_daily": 37.91,
+        "rsi14_30m": 18.46,
+        "rsi_alerts": [
+          "30分钟RSI超卖"
+        ],
+        "latest_kline_date": "2026-12-23"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1244.66,
+        "pct": -2.79,
+        "change": -35.69,
+        "volume": 9708898.0,
+        "amount": 77461766650.6,
+        "open": 1276.98,
+        "prev_close": 1280.35,
+        "high": 1289.87,
+        "low": 1242.98,
+        "rsi14_daily": 39.16,
+        "rsi14_30m": 17.6,
+        "rsi_alerts": [
+          "30分钟RSI超卖"
+        ],
+        "latest_kline_date": "2026-12-23"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 78,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 32,
+      "broken": 18,
+      "limit_down": 0,
+      "seal_success_rate": 64.0,
+      "max_streak": 5,
+      "streak_leaders": [
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "pct": 9.934853553771973,
+          "streak": 5,
+          "industry": "房地产开",
+          "seal_fund": 263399411.0,
+          "open_count": 0
+        },
+        {
+          "code": "002918",
+          "name": "蒙娜丽莎",
+          "pct": 9.978070259094238,
+          "streak": 2,
+          "industry": "家居用品",
+          "seal_fund": 349716010.0,
+          "open_count": 2
+        },
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "pct": 10.032715797424316,
+          "streak": 2,
+          "industry": "金属新材",
+          "seal_fund": 50331341.0,
+          "open_count": 4
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "pct": 9.987516403198242,
+          "streak": 2,
+          "industry": "汽车零部",
+          "seal_fund": 44220262.0,
+          "open_count": 0
+        },
+        {
+          "code": "603696",
+          "name": "安记食品",
+          "pct": 10.029069900512695,
+          "streak": 2,
+          "industry": "调味发酵",
+          "seal_fund": 37933270.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 71.5,
+      "label": "偏强",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1505",
+          "name": "其他农产品加工",
+          "pct": -1.36,
+          "main_net": 1057019136.0,
+          "main_ratio": 26.57,
+          "super_net": 1160566368.0,
+          "large_net": -103547232.0,
+          "mid_net": -456747824.0,
+          "small_net": -615547312.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1256",
+          "name": "农产品加工",
+          "pct": -1.42,
+          "main_net": 994908432.0,
+          "main_ratio": 18.04,
+          "super_net": 1161015760.0,
+          "large_net": -166107328.0,
+          "mid_net": -450111824.0,
+          "small_net": -559165488.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0433",
+          "name": "农林牧渔",
+          "pct": -1.71,
+          "main_net": 927706464.0,
+          "main_ratio": 4.99,
+          "super_net": 1242200256.0,
+          "large_net": -314493792.0,
+          "mid_net": -211460608.0,
+          "small_net": -753426944.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1457",
+          "name": "厨房小家电",
+          "pct": -0.33,
+          "main_net": 696925696.0,
+          "main_ratio": 11.73,
+          "super_net": 980383952.0,
+          "large_net": -283458256.0,
+          "mid_net": -375837968.0,
+          "small_net": -322343568.0,
+          "leader_code": "九阳股份",
+          "leader_name": "002242",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1332",
+          "name": "电子化学品Ⅲ",
+          "pct": -2.41,
+          "main_net": 481137248.0,
+          "main_ratio": 2.47,
+          "super_net": 338072240.0,
+          "large_net": 143065008.0,
+          "mid_net": -151458560.0,
+          "small_net": -336550912.0,
+          "leader_code": "N优邦",
+          "leader_name": "301639",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1039",
+          "name": "电子化学品Ⅱ",
+          "pct": -2.41,
+          "main_net": 481137248.0,
+          "main_ratio": 2.47,
+          "super_net": 338072240.0,
+          "large_net": 143065008.0,
+          "mid_net": -151458560.0,
+          "small_net": -336550912.0,
+          "leader_code": "N优邦",
+          "leader_name": "301639",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1443",
+          "name": "橡胶助剂",
+          "pct": 3.34,
+          "main_net": 462779351.0,
+          "main_ratio": 24.5,
+          "super_net": 428128311.0,
+          "large_net": 34651040.0,
+          "mid_net": -189700480.0,
+          "small_net": -273073920.0,
+          "leader_code": "彤程新材",
+          "leader_name": "603650",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0464",
+          "name": "石油石化",
+          "pct": -1.31,
+          "main_net": 360998528.0,
+          "main_ratio": 4.14,
+          "super_net": 80549056.0,
+          "large_net": 280449472.0,
+          "mid_net": 88868176.0,
+          "small_net": -450229360.0,
+          "leader_code": "中国海油",
+          "leader_name": "600938",
+          "leader_pct": 1.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1450",
+          "name": "空调",
+          "pct": 0.33,
+          "main_net": 295431616.0,
+          "main_ratio": 7.54,
+          "super_net": 142527344.0,
+          "large_net": 152904272.0,
+          "mid_net": -280888384.0,
+          "small_net": -14544080.0,
+          "leader_code": "美的集团",
+          "leader_name": "000333",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1491",
+          "name": "端到端供应链服务",
+          "pct": 0.19,
+          "main_net": 312544065.0,
+          "main_ratio": 16.44,
+          "super_net": 322770977.0,
+          "large_net": -10226912.0,
+          "mid_net": -138208096.0,
+          "small_net": -174335968.0,
+          "leader_code": "东方嘉盛",
+          "leader_name": "002889",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1239",
+          "name": "白色家电",
+          "pct": 0.29,
+          "main_net": 339350240.0,
+          "main_ratio": 6.47,
+          "super_net": 155100880.0,
+          "large_net": 184249360.0,
+          "mid_net": -303242320.0,
+          "small_net": -36144960.0,
+          "leader_code": "美的集团",
+          "leader_name": "000333",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1018",
+          "name": "橡胶",
+          "pct": -1.55,
+          "main_net": 355909120.0,
+          "main_ratio": 10.74,
+          "super_net": 401166384.0,
+          "large_net": -45257264.0,
+          "mid_net": -165472480.0,
+          "small_net": -199403728.0,
+          "leader_code": "彤程新材",
+          "leader_name": "603650",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0464",
+          "name": "石油石化",
+          "pct": -1.31,
+          "main_net": 360998528.0,
+          "main_ratio": 4.14,
+          "super_net": 80549056.0,
+          "large_net": 280449472.0,
+          "mid_net": 88868176.0,
+          "small_net": -450229360.0,
+          "leader_code": "中国海油",
+          "leader_name": "600938",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1443",
+          "name": "橡胶助剂",
+          "pct": 3.34,
+          "main_net": 462779351.0,
+          "main_ratio": 24.5,
+          "super_net": 428128311.0,
+          "large_net": 34651040.0,
+          "mid_net": -189700480.0,
+          "small_net": -273073920.0,
+          "leader_code": "彤程新材",
+          "leader_name": "603650",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1332",
+          "name": "电子化学品Ⅲ",
+          "pct": -2.41,
+          "main_net": 481137248.0,
+          "main_ratio": 2.47,
+          "super_net": 338072240.0,
+          "large_net": 143065008.0,
+          "mid_net": -151458560.0,
+          "small_net": -336550912.0,
+          "leader_code": "N优邦",
+          "leader_name": "301639",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1039",
+          "name": "电子化学品Ⅱ",
+          "pct": -2.41,
+          "main_net": 481137248.0,
+          "main_ratio": 2.47,
+          "super_net": 338072240.0,
+          "large_net": 143065008.0,
+          "mid_net": -151458560.0,
+          "small_net": -336550912.0,
+          "leader_code": "N优邦",
+          "leader_name": "301639",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0841",
+          "name": "体外诊断概念",
+          "pct": -1.63,
+          "main_net": 1454251216.0,
+          "main_ratio": 9.49,
+          "super_net": 1663868752.0,
+          "large_net": -209617536.0,
+          "mid_net": -425767424.0,
+          "small_net": -1031408896.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1025",
+          "name": "预制菜概念",
+          "pct": -0.98,
+          "main_net": 1313029040.0,
+          "main_ratio": 9.25,
+          "super_net": 1399996944.0,
+          "large_net": -86967904.0,
+          "mid_net": -481027760.0,
+          "small_net": -856750336.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0967",
+          "name": "水产概念",
+          "pct": 0.04,
+          "main_net": 1295557808.0,
+          "main_ratio": 17.39,
+          "super_net": 1350776672.0,
+          "large_net": -55218864.0,
+          "mid_net": -430109888.0,
+          "small_net": -865457760.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0614",
+          "name": "食品安全",
+          "pct": -1.56,
+          "main_net": 1292081648.0,
+          "main_ratio": 12.83,
+          "super_net": 1512903712.0,
+          "large_net": -220822064.0,
+          "mid_net": -580757952.0,
+          "small_net": -720351536.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1659",
+          "name": "精准诊断",
+          "pct": -2.06,
+          "main_net": 1101936080.0,
+          "main_ratio": 7.41,
+          "super_net": 1333892176.0,
+          "large_net": -231956096.0,
+          "mid_net": -346095360.0,
+          "small_net": -761679104.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1068",
+          "name": "净水概念",
+          "pct": -1.27,
+          "main_net": 1019868656.0,
+          "main_ratio": 9.61,
+          "super_net": 1104574768.0,
+          "large_net": -84706112.0,
+          "mid_net": -622897072.0,
+          "small_net": -397003520.0,
+          "leader_code": "九阳股份",
+          "leader_name": "002242",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1056",
+          "name": "幽门螺杆菌概念",
+          "pct": -1.8,
+          "main_net": 894291856.0,
+          "main_ratio": 8.78,
+          "super_net": 1064107664.0,
+          "large_net": -169815808.0,
+          "mid_net": -456449328.0,
+          "small_net": -437672560.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1753",
+          "name": "光刻胶",
+          "pct": -1.18,
+          "main_net": 871559728.0,
+          "main_ratio": 4.26,
+          "super_net": 721937488.0,
+          "large_net": 149622240.0,
+          "mid_net": -23668480.0,
+          "small_net": -827291392.0,
+          "leader_code": "彤程新材",
+          "leader_name": "603650",
+          "leader_pct": 1.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK0677",
+          "name": "粤港自贸",
+          "pct": -2.07,
+          "main_net": 634010144.0,
+          "main_ratio": 3.6,
+          "super_net": 817124528.0,
+          "large_net": -183114384.0,
+          "mid_net": -356021760.0,
+          "small_net": -303319296.0,
+          "leader_code": "证通电子",
+          "leader_name": "002197",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0671",
+          "name": "彩票概念",
+          "pct": -0.97,
+          "main_net": 634578240.0,
+          "main_ratio": 14.86,
+          "super_net": 749070608.0,
+          "large_net": -114492368.0,
+          "mid_net": -268701520.0,
+          "small_net": -365850960.0,
+          "leader_code": "证通电子",
+          "leader_name": "002197",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0665",
+          "name": "电商概念",
+          "pct": -1.64,
+          "main_net": 640569856.0,
+          "main_ratio": 0.88,
+          "super_net": 1267097344.0,
+          "large_net": -626527488.0,
+          "mid_net": -173712384.0,
+          "small_net": -499505408.0,
+          "leader_code": "九阳股份",
+          "leader_name": "002242",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0693",
+          "name": "基因测序",
+          "pct": -2.38,
+          "main_net": 681318384.0,
+          "main_ratio": 4.85,
+          "super_net": 911339376.0,
+          "large_net": -230020992.0,
+          "mid_net": -426905392.0,
+          "small_net": -257348864.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1753",
+          "name": "光刻胶",
+          "pct": -1.18,
+          "main_net": 871559728.0,
+          "main_ratio": 4.26,
+          "super_net": 721937488.0,
+          "large_net": 149622240.0,
+          "mid_net": -23668480.0,
+          "small_net": -827291392.0,
+          "leader_code": "彤程新材",
+          "leader_name": "603650",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1056",
+          "name": "幽门螺杆菌概念",
+          "pct": -1.8,
+          "main_net": 894291856.0,
+          "main_ratio": 8.78,
+          "super_net": 1064107664.0,
+          "large_net": -169815808.0,
+          "mid_net": -456449328.0,
+          "small_net": -437672560.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1068",
+          "name": "净水概念",
+          "pct": -1.27,
+          "main_net": 1019868656.0,
+          "main_ratio": 9.61,
+          "super_net": 1104574768.0,
+          "large_net": -84706112.0,
+          "mid_net": -622897072.0,
+          "small_net": -397003520.0,
+          "leader_code": "九阳股份",
+          "leader_name": "002242",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1659",
+          "name": "精准诊断",
+          "pct": -2.06,
+          "main_net": 1101936080.0,
+          "main_ratio": 7.41,
+          "super_net": 1333892176.0,
+          "large_net": -231956096.0,
+          "mid_net": -346095360.0,
+          "small_net": -761679104.0,
+          "leader_code": "东方海洋",
+          "leader_name": "002086",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 1219530.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 659853.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 652755.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 532378.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 511438.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 415031.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "002969",
+        "name": "嘉美包装",
+        "pct": 395886.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "海峡两岸",
+          "2026中报预增"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 392801.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 390198.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 375427.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 296310.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字水印",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 291581.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "000525",
+        "name": "红太阳",
+        "pct": 286164.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "草甘膦",
+          "NMN概念"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 281047.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "002724",
+        "name": "海洋王",
+        "pct": 263908.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "军工",
+          "无人机"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "000573",
+        "name": "粤宏远A",
+        "pct": 252348.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "广东自贸区",
+          "粤港澳大湾区"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "000678",
+        "name": "襄阳轴承",
+        "pct": 246295.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "农机"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 245792.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 210736.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 193440.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "小红书概念",
+          "快手概念"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-22T23:14:07+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": -0.14,
+          "rsi30_change": -11.68
+        },
+        "chinext": {
+          "pct_change_points": 0.89,
+          "rsi30_change": -9.12
+        },
+        "star50": {
+          "pct_change_points": 0.94,
+          "rsi30_change": -3.45
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": 2.8
+    }
   }
 ]
