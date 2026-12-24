@@ -128564,5 +128564,886 @@
       "up_ratio": null,
       "emotion_score": null
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-24T23:00:05+08:00",
+    "trade_date": "2026-12-24",
+    "is_trading_day": true,
+    "market_phase": "收盘后",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3583.72,
+        "pct": 0.14,
+        "change": 5.09,
+        "volume": 380765575.0,
+        "amount": 540369178834.8,
+        "open": 3578.35,
+        "prev_close": 3578.63,
+        "high": 3586.27,
+        "low": 3568.09,
+        "rsi14_daily": 42.42,
+        "rsi14_30m": 41.63,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-24"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2238.04,
+        "pct": 0.48,
+        "change": 10.71,
+        "volume": 142025907.0,
+        "amount": 300121662855.29,
+        "open": 2238.53,
+        "prev_close": 2227.33,
+        "high": 2259.64,
+        "low": 2224.06,
+        "rsi14_daily": 38.99,
+        "rsi14_30m": 32.55,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-24"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1263.06,
+        "pct": 1.35,
+        "change": 16.85,
+        "volume": 9299192.0,
+        "amount": 73070259098.4,
+        "open": 1249.4,
+        "prev_close": 1246.21,
+        "high": 1266.48,
+        "low": 1233.85,
+        "rsi14_daily": 42.05,
+        "rsi14_30m": 41.86,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-24"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 62,
+      "broken": 23,
+      "limit_down": 0,
+      "seal_success_rate": 72.9,
+      "max_streak": 3,
+      "streak_leaders": [
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "pct": 9.988649368286133,
+          "streak": 3,
+          "industry": "汽车零部",
+          "seal_fund": 169189725.0,
+          "open_count": 1
+        },
+        {
+          "code": "002969",
+          "name": "嘉美包装",
+          "pct": 9.9580717086792,
+          "streak": 2,
+          "industry": "包装印刷",
+          "seal_fund": 321132887.0,
+          "open_count": 0
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "通信设备",
+          "seal_fund": 311035098.0,
+          "open_count": 0
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "pct": 9.971098899841309,
+          "streak": 2,
+          "industry": "农产品加",
+          "seal_fund": 114153805.0,
+          "open_count": 3
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "pct": 9.993552207946777,
+          "streak": 2,
+          "industry": "家居用品",
+          "seal_fund": 103952823.0,
+          "open_count": 0
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "pct": 10.010537147521973,
+          "streak": 2,
+          "industry": "通信设备",
+          "seal_fund": 72818352.0,
+          "open_count": 3
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "pct": 10.03649616241455,
+          "streak": 2,
+          "industry": "医药商业",
+          "seal_fund": 59287526.0,
+          "open_count": 0
+        },
+        {
+          "code": "002005",
+          "name": "德豪润达",
+          "pct": 10.091742515563965,
+          "streak": 2,
+          "industry": "小家电",
+          "seal_fund": 31407220.0,
+          "open_count": 4
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 81.3,
+      "label": "高热",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1205",
+          "name": "机械设备",
+          "pct": 1.82,
+          "main_net": 4422637056.0,
+          "main_ratio": 3.46,
+          "super_net": 3748378368.0,
+          "large_net": 674258688.0,
+          "mid_net": -2517932544.0,
+          "small_net": -1702482944.0,
+          "leader_code": "宇树科技-W",
+          "leader_name": "688836",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0481",
+          "name": "汽车零部件",
+          "pct": 2.63,
+          "main_net": 3269013504.0,
+          "main_ratio": 5.17,
+          "super_net": 2991345408.0,
+          "large_net": 277668096.0,
+          "mid_net": -1376833024.0,
+          "small_net": -1716426240.0,
+          "leader_code": "万向钱潮",
+          "leader_name": "000559",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1211",
+          "name": "汽车",
+          "pct": 2.2,
+          "main_net": 3073358592.0,
+          "main_ratio": 4.27,
+          "super_net": 2902701568.0,
+          "large_net": 170657024.0,
+          "mid_net": -1547435264.0,
+          "small_net": -1350584832.0,
+          "leader_code": "万向钱潮",
+          "leader_name": "000559",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1526",
+          "name": "底盘与发动机系统",
+          "pct": 3.06,
+          "main_net": 2242209424.0,
+          "main_ratio": 6.67,
+          "super_net": 2486388624.0,
+          "large_net": -244179200.0,
+          "mid_net": -1176839936.0,
+          "small_net": -1022829312.0,
+          "leader_code": "万向钱潮",
+          "leader_name": "000559",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0545",
+          "name": "通用设备",
+          "pct": 2.35,
+          "main_net": 2223210640.0,
+          "main_ratio": 4.2,
+          "super_net": 2100347536.0,
+          "large_net": 122863104.0,
+          "mid_net": -1385647360.0,
+          "small_net": -759769088.0,
+          "leader_code": "宁波东力",
+          "leader_name": "002164",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1201",
+          "name": "电子",
+          "pct": 1.11,
+          "main_net": 2081794048.0,
+          "main_ratio": 0.84,
+          "super_net": 170613760.0,
+          "large_net": 1911180288.0,
+          "mid_net": -1433616384.0,
+          "small_net": -613163008.0,
+          "leader_code": "摩尔线程-U",
+          "leader_name": "688795",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0737",
+          "name": "软件开发",
+          "pct": 2.06,
+          "main_net": 1912529088.0,
+          "main_ratio": 4.42,
+          "super_net": 1305087936.0,
+          "large_net": 607441152.0,
+          "mid_net": -9150720.0,
+          "small_net": -1879450880.0,
+          "leader_code": "天融信",
+          "leader_name": "002212",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1207",
+          "name": "计算机",
+          "pct": 1.55,
+          "main_net": 1834856704.0,
+          "main_ratio": 1.54,
+          "super_net": 2460942848.0,
+          "large_net": -626086144.0,
+          "mid_net": -1144257536.0,
+          "small_net": -667917056.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1448",
+          "name": "横向通用软件",
+          "pct": 3.29,
+          "main_net": 1552312560.0,
+          "main_ratio": 7.01,
+          "super_net": 993683696.0,
+          "large_net": 558628864.0,
+          "mid_net": 56880384.0,
+          "small_net": -1609192960.0,
+          "leader_code": "天融信",
+          "leader_name": "002212",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1338",
+          "name": "消费电子零部件及组装",
+          "pct": 1.3,
+          "main_net": 1650184368.0,
+          "main_ratio": 5.45,
+          "super_net": 1236034480.0,
+          "large_net": 414149888.0,
+          "mid_net": -753194496.0,
+          "small_net": -894074624.0,
+          "leader_code": "立讯精密",
+          "leader_name": "002475",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1237",
+          "name": "自动化设备",
+          "pct": 3.01,
+          "main_net": 1672479488.0,
+          "main_ratio": 4.24,
+          "super_net": 1370131200.0,
+          "large_net": 302348288.0,
+          "mid_net": -897277440.0,
+          "small_net": -706394624.0,
+          "leader_code": "宇树科技-W",
+          "leader_name": "688836",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1331",
+          "name": "数字芯片设计",
+          "pct": 1.62,
+          "main_net": 1705210624.0,
+          "main_ratio": 3.08,
+          "super_net": 334780416.0,
+          "large_net": 1370430208.0,
+          "mid_net": -1052647680.0,
+          "small_net": -656951808.0,
+          "leader_code": "摩尔线程-U",
+          "leader_name": "688795",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1207",
+          "name": "计算机",
+          "pct": 1.55,
+          "main_net": 1834856704.0,
+          "main_ratio": 1.54,
+          "super_net": 2460942848.0,
+          "large_net": -626086144.0,
+          "mid_net": -1144257536.0,
+          "small_net": -667917056.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0737",
+          "name": "软件开发",
+          "pct": 2.06,
+          "main_net": 1912529088.0,
+          "main_ratio": 4.42,
+          "super_net": 1305087936.0,
+          "large_net": 607441152.0,
+          "mid_net": -9150720.0,
+          "small_net": -1879450880.0,
+          "leader_code": "天融信",
+          "leader_name": "002212",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1201",
+          "name": "电子",
+          "pct": 1.11,
+          "main_net": 2081794048.0,
+          "main_ratio": 0.84,
+          "super_net": 170613760.0,
+          "large_net": 1911180288.0,
+          "mid_net": -1433616384.0,
+          "small_net": -613163008.0,
+          "leader_code": "摩尔线程-U",
+          "leader_name": "688795",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0545",
+          "name": "通用设备",
+          "pct": 2.35,
+          "main_net": 2223210640.0,
+          "main_ratio": 4.2,
+          "super_net": 2100347536.0,
+          "large_net": 122863104.0,
+          "mid_net": -1385647360.0,
+          "small_net": -759769088.0,
+          "leader_code": "宁波东力",
+          "leader_name": "002164",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK1184",
+          "name": "人形机器人",
+          "pct": 3.87,
+          "main_net": 9100999424.0,
+          "main_ratio": 4.96,
+          "super_net": 7987114240.0,
+          "large_net": 1113885184.0,
+          "mid_net": -4972428800.0,
+          "small_net": -3922914304.0,
+          "leader_code": "摩尔线程-U",
+          "leader_name": "688795",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1090",
+          "name": "机器人概念",
+          "pct": 2.21,
+          "main_net": 5439888896.0,
+          "main_ratio": 1.84,
+          "super_net": 5639401472.0,
+          "large_net": -199512576.0,
+          "mid_net": -4352147456.0,
+          "small_net": -692596736.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1100",
+          "name": "减速器",
+          "pct": 5.76,
+          "main_net": 3486560768.0,
+          "main_ratio": 5.71,
+          "super_net": 3243946752.0,
+          "large_net": 242614016.0,
+          "mid_net": -1733278720.0,
+          "small_net": -1611030528.0,
+          "leader_code": "光洋股份",
+          "leader_name": "002708",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1783",
+          "name": "汽车电子",
+          "pct": 1.58,
+          "main_net": 3289600000.0,
+          "main_ratio": 2.4,
+          "super_net": 2220957184.0,
+          "large_net": 1068642816.0,
+          "mid_net": -1471291136.0,
+          "small_net": -1777945856.0,
+          "leader_code": "中际旭创",
+          "leader_name": "300308",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1145",
+          "name": "机器人执行器",
+          "pct": 6.15,
+          "main_net": 3057075200.0,
+          "main_ratio": 7.07,
+          "super_net": 2727594496.0,
+          "large_net": 329480704.0,
+          "mid_net": -1537459968.0,
+          "small_net": -1485730048.0,
+          "leader_code": "三花智控",
+          "leader_name": "002050",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0800",
+          "name": "人工智能",
+          "pct": 1.06,
+          "main_net": 2992322048.0,
+          "main_ratio": 1.21,
+          "super_net": 3142284032.0,
+          "large_net": -149961984.0,
+          "mid_net": -2911334400.0,
+          "small_net": 9801728.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1643",
+          "name": "小盘股",
+          "pct": 0.86,
+          "main_net": 2840610304.0,
+          "main_ratio": 1.12,
+          "super_net": 3380238336.0,
+          "large_net": -539628032.0,
+          "mid_net": -3248918528.0,
+          "small_net": 421486592.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0710",
+          "name": "量子科技",
+          "pct": 2.23,
+          "main_net": 2681835776.0,
+          "main_ratio": 5.04,
+          "super_net": 2343647488.0,
+          "large_net": 338188288.0,
+          "mid_net": -979099904.0,
+          "small_net": -1683669248.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK1178",
+          "name": "AI眼镜",
+          "pct": 1.57,
+          "main_net": 2173627648.0,
+          "main_ratio": 3.36,
+          "super_net": 1491383296.0,
+          "large_net": 682244352.0,
+          "mid_net": -576912640.0,
+          "small_net": -1595508480.0,
+          "leader_code": "立讯精密",
+          "leader_name": "002475",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0802",
+          "name": "智能驾驶",
+          "pct": 1.33,
+          "main_net": 2358979840.0,
+          "main_ratio": 2.43,
+          "super_net": 2721591296.0,
+          "large_net": -362611456.0,
+          "mid_net": -1759935232.0,
+          "small_net": -534505728.0,
+          "leader_code": "中际旭创",
+          "leader_name": "300308",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1005",
+          "name": "专精特新",
+          "pct": 1.44,
+          "main_net": 2370873344.0,
+          "main_ratio": 1.06,
+          "super_net": 1831815168.0,
+          "large_net": 539058176.0,
+          "mid_net": -1766326272.0,
+          "small_net": -271273984.0,
+          "leader_code": "雷赛智能",
+          "leader_name": "002979",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0900",
+          "name": "新能源车",
+          "pct": 1.63,
+          "main_net": 2420462080.0,
+          "main_ratio": 1.12,
+          "super_net": 2985043456.0,
+          "large_net": -564581376.0,
+          "mid_net": -2142333696.0,
+          "small_net": -160325632.0,
+          "leader_code": "三花智控",
+          "leader_name": "002050",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0710",
+          "name": "量子科技",
+          "pct": 2.23,
+          "main_net": 2681835776.0,
+          "main_ratio": 5.04,
+          "super_net": 2343647488.0,
+          "large_net": 338188288.0,
+          "mid_net": -979099904.0,
+          "small_net": -1683669248.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1643",
+          "name": "小盘股",
+          "pct": 0.86,
+          "main_net": 2840610304.0,
+          "main_ratio": 1.12,
+          "super_net": 3380238336.0,
+          "large_net": -539628032.0,
+          "mid_net": -3248918528.0,
+          "small_net": 421486592.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0800",
+          "name": "人工智能",
+          "pct": 1.06,
+          "main_net": 2992322048.0,
+          "main_ratio": 1.21,
+          "super_net": 3142284032.0,
+          "large_net": -149961984.0,
+          "mid_net": -2911334400.0,
+          "small_net": 9801728.0,
+          "leader_code": "宇信科技",
+          "leader_name": "300674",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1145",
+          "name": "机器人执行器",
+          "pct": 6.15,
+          "main_net": 3057075200.0,
+          "main_ratio": 7.07,
+          "super_net": 2727594496.0,
+          "large_net": 329480704.0,
+          "mid_net": -1537459968.0,
+          "small_net": -1485730048.0,
+          "leader_code": "三花智控",
+          "leader_name": "002050",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 910209.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 549441.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 540903.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 459340.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 430160.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "002368",
+        "name": "太极股份",
+        "pct": 398222.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "DRG/DIP",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 323988.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 300057.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 268912.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 262805.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "000573",
+        "name": "粤宏远A",
+        "pct": 254905.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "广东自贸区",
+          "粤港澳大湾区"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "000678",
+        "name": "襄阳轴承",
+        "pct": 246427.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "农机"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 223391.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 213338.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 211826.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 211158.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 206762.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "小红书概念",
+          "快手概念"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "603667",
+        "name": "五洲新春",
+        "pct": 201383.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "人形机器人"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "688836",
+        "name": "宇树科技",
+        "pct": 201346.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "人形机器人",
+          "科创次新股"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "002969",
+        "name": "嘉美包装",
+        "pct": 199442.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "海峡两岸",
+          "2026中报预增"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-24T15:07:46+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "chinext": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "star50": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        }
+      },
+      "up_ratio": null,
+      "emotion_score": null
+    }
   }
 ]
