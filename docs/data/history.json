@@ -128178,5 +128178,391 @@
       "up_ratio": 0.0,
       "emotion_score": 0.1
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-24T15:07:46+08:00",
+    "trade_date": null,
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+      }
+    },
+    "breadth": {
+      "error": "GET failed: https://push2.eastmoney.com/api/qt/clist/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6000&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf3"
+    },
+    "limit_emotion": {
+      "limit_up": 63,
+      "broken": 22,
+      "limit_down": 0,
+      "seal_success_rate": 74.1,
+      "max_streak": 3,
+      "streak_leaders": [
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "pct": 9.988649368286133,
+          "streak": 3,
+          "industry": "汽车零部",
+          "seal_fund": 169189725.0,
+          "open_count": 1
+        },
+        {
+          "code": "002969",
+          "name": "嘉美包装",
+          "pct": 9.9580717086792,
+          "streak": 2,
+          "industry": "包装印刷",
+          "seal_fund": 321132887.0,
+          "open_count": 0
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "通信设备",
+          "seal_fund": 311035098.0,
+          "open_count": 0
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "pct": 9.971098899841309,
+          "streak": 2,
+          "industry": "农产品加",
+          "seal_fund": 114153805.0,
+          "open_count": 3
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "pct": 10.010537147521973,
+          "streak": 2,
+          "industry": "通信设备",
+          "seal_fund": 72818352.0,
+          "open_count": 3
+        },
+        {
+          "code": "002005",
+          "name": "德豪润达",
+          "pct": 10.091742515563965,
+          "streak": 2,
+          "industry": "小家电",
+          "seal_fund": 31407220.0,
+          "open_count": 4
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "pct": 9.993552207946777,
+          "streak": 2,
+          "industry": "家居用品",
+          "seal_fund": 8809784.0,
+          "open_count": 0
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "pct": 10.03649616241455,
+          "streak": 2,
+          "industry": "医药商业",
+          "seal_fund": 8078994.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": null,
+      "label": "数据不足"
+    },
+    "fund_flow": {
+      "industry_top_in": [],
+      "industry_top_out": [],
+      "concept_top_in": [],
+      "concept_top_out": []
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 1155904.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 818445.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "002368",
+        "name": "太极股份",
+        "pct": 742444.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "DRG/DIP",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 652742.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 629467.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 612506.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 447217.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 355951.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 352591.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 331779.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002969",
+        "name": "嘉美包装",
+        "pct": 329729.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "海峡两岸",
+          "2026中报预增"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 322215.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "000573",
+        "name": "粤宏远A",
+        "pct": 313381.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "广东自贸区",
+          "粤港澳大湾区"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "603122",
+        "name": "合富中国",
+        "pct": 311474.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "海峡两岸",
+          "猴痘概念"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 295983.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": 259336.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "网络安全"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 252668.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "002212",
+        "name": "天融信",
+        "pct": 244521.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "000678",
+        "name": "襄阳轴承",
+        "pct": 242658.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "农机"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000592",
+        "name": "平潭发展",
+        "pct": 236407.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "福建自贸区",
+          "海峡两岸"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "error: GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=12)",
+      "breadth": "error: GET failed: https://push2.eastmoney.com/api/qt/clist/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6000&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf3",
+      "board_flow": "error: GET failed: https://push2.eastmoney.com/api/qt/clist/get: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=40&po=1&np=1&fltt=2&invt=2&fid=f62&fs=m%3A90%2Bt%3A2%2Bf%3A%2150&fields=f12%2Cf14%2Cf3%2Cf62%2Cf184%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf204%2Cf205%2Cf206",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-23T22:41:40+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "chinext": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "star50": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        }
+      },
+      "up_ratio": null,
+      "emotion_score": null
+    }
   }
 ]
