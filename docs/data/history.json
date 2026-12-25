@@ -129445,5 +129445,877 @@
       "up_ratio": null,
       "emotion_score": null
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-25T15:28:50+08:00",
+    "trade_date": "2026-12-25",
+    "is_trading_day": true,
+    "market_phase": "收盘后",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "price": 3557.74,
+        "pct": -0.72,
+        "change": -25.98,
+        "volume": 386261986.0,
+        "amount": 556386297557.3,
+        "open": 3577.83,
+        "prev_close": 3583.72,
+        "high": 3600.39,
+        "low": 3555.59,
+        "rsi14_daily": 38.37,
+        "rsi14_30m": 30.44,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-25"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "price": 2189.33,
+        "pct": -2.18,
+        "change": -48.71,
+        "volume": 155396267.0,
+        "amount": 307385208340.41,
+        "open": 2226.02,
+        "prev_close": 2238.04,
+        "high": 2250.14,
+        "low": 2189.33,
+        "rsi14_daily": 35.95,
+        "rsi14_30m": 20.06,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-25"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "price": 1234.62,
+        "pct": -2.25,
+        "change": -28.44,
+        "volume": 9324841.0,
+        "amount": 72665329731.2,
+        "open": 1250.21,
+        "prev_close": 1263.06,
+        "high": 1266.81,
+        "low": 1219.84,
+        "rsi14_daily": 38.88,
+        "rsi14_30m": 36.09,
+        "rsi_alerts": [],
+        "latest_kline_date": "2026-12-25"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 79,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 24,
+      "broken": 15,
+      "limit_down": 0,
+      "seal_success_rate": 61.5,
+      "max_streak": 4,
+      "streak_leaders": [
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "pct": 10.010319709777832,
+          "streak": 4,
+          "industry": "汽车零部",
+          "seal_fund": 219323274.0,
+          "open_count": 0
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "pct": 9.991809844970703,
+          "streak": 3,
+          "industry": "通信设备",
+          "seal_fund": 156604544.0,
+          "open_count": 2
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "pct": 10.023446083068848,
+          "streak": 3,
+          "industry": "家居用品",
+          "seal_fund": 3326044.0,
+          "open_count": 4
+        },
+        {
+          "code": "000985",
+          "name": "大庆华科",
+          "pct": 10.023725509643555,
+          "streak": 2,
+          "industry": "炼化及贸",
+          "seal_fund": 336811459.0,
+          "open_count": 1
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "软件开发",
+          "seal_fund": 265188077.0,
+          "open_count": 0
+        },
+        {
+          "code": "600293",
+          "name": "三峡新材",
+          "pct": 9.90099048614502,
+          "streak": 2,
+          "industry": "玻璃玻纤",
+          "seal_fund": 7684308.0,
+          "open_count": 0
+        },
+        {
+          "code": "600579",
+          "name": "中化装备",
+          "pct": 9.954751014709473,
+          "streak": 2,
+          "industry": "专用设备",
+          "seal_fund": 2765097.0,
+          "open_count": 0
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 70.9,
+      "label": "偏强",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1448",
+          "name": "横向通用软件",
+          "pct": 1.69,
+          "main_net": 1491634544.0,
+          "main_ratio": 5.68,
+          "super_net": 1731570800.0,
+          "large_net": -239936256.0,
+          "mid_net": -487930880.0,
+          "small_net": -1003703552.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1626",
+          "name": "稀土",
+          "pct": 5.12,
+          "main_net": 1163806304.0,
+          "main_ratio": 12.91,
+          "super_net": 1138543504.0,
+          "large_net": 25262800.0,
+          "mid_net": -569448784.0,
+          "small_net": -594357504.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0737",
+          "name": "软件开发",
+          "pct": -1.63,
+          "main_net": 965466368.0,
+          "main_ratio": 1.93,
+          "super_net": 1728299008.0,
+          "large_net": -762832640.0,
+          "mid_net": -439193344.0,
+          "small_net": -537926400.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1027",
+          "name": "小金属",
+          "pct": -0.31,
+          "main_net": 928504560.0,
+          "main_ratio": 5.06,
+          "super_net": 1057183136.0,
+          "large_net": -128678576.0,
+          "mid_net": -503849984.0,
+          "small_net": -424597760.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1302",
+          "name": "电池化学品",
+          "pct": 1.06,
+          "main_net": 589583936.0,
+          "main_ratio": 4.43,
+          "super_net": 367856496.0,
+          "large_net": 221727440.0,
+          "mid_net": 120588800.0,
+          "small_net": -715430656.0,
+          "leader_code": "龙蟠科技",
+          "leader_name": "603906",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1203",
+          "name": "非银金融",
+          "pct": 0.22,
+          "main_net": 585597136.0,
+          "main_ratio": 2.2,
+          "super_net": 771700432.0,
+          "large_net": -186103296.0,
+          "mid_net": -499889152.0,
+          "small_net": -85708032.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1033",
+          "name": "电池",
+          "pct": 0.14,
+          "main_net": 556550528.0,
+          "main_ratio": 1.45,
+          "super_net": -154861440.0,
+          "large_net": 711411968.0,
+          "mid_net": 743820288.0,
+          "small_net": -1282022912.0,
+          "leader_code": "龙蟠科技",
+          "leader_name": "603906",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1366",
+          "name": "证券Ⅲ",
+          "pct": 0.24,
+          "main_net": 382125920.0,
+          "main_ratio": 2.21,
+          "super_net": 434967136.0,
+          "large_net": -52841216.0,
+          "mid_net": -348401152.0,
+          "small_net": -33724672.0,
+          "leader_code": "中银证券",
+          "leader_name": "601696",
+          "leader_pct": 1.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK0738",
+          "name": "多元金融",
+          "pct": -0.17,
+          "main_net": 300898345.0,
+          "main_ratio": 7.72,
+          "super_net": 319369001.0,
+          "large_net": -18470656.0,
+          "mid_net": -141803088.0,
+          "small_net": -159095264.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1618",
+          "name": "磁性材料",
+          "pct": 0.73,
+          "main_net": 301219424.0,
+          "main_ratio": 3.4,
+          "super_net": 428148816.0,
+          "large_net": -126929392.0,
+          "mid_net": -86502672.0,
+          "small_net": -214716752.0,
+          "leader_code": "英洛华",
+          "leader_name": "000795",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1359",
+          "name": "金融控股",
+          "pct": 1.26,
+          "main_net": 308549783.0,
+          "main_ratio": 17.9,
+          "super_net": 330158951.0,
+          "large_net": -21609168.0,
+          "mid_net": -149473184.0,
+          "small_net": -159076592.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1366",
+          "name": "证券Ⅲ",
+          "pct": 0.24,
+          "main_net": 382125920.0,
+          "main_ratio": 2.21,
+          "super_net": 434967136.0,
+          "large_net": -52841216.0,
+          "mid_net": -348401152.0,
+          "small_net": -33724672.0,
+          "leader_code": "中银证券",
+          "leader_name": "601696",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0473",
+          "name": "证券Ⅱ",
+          "pct": 0.24,
+          "main_net": 382125920.0,
+          "main_ratio": 2.21,
+          "super_net": 434967136.0,
+          "large_net": -52841216.0,
+          "mid_net": -348401152.0,
+          "small_net": -33724672.0,
+          "leader_code": "中银证券",
+          "leader_name": "601696",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1033",
+          "name": "电池",
+          "pct": 0.14,
+          "main_net": 556550528.0,
+          "main_ratio": 1.45,
+          "super_net": -154861440.0,
+          "large_net": 711411968.0,
+          "mid_net": 743820288.0,
+          "small_net": -1282022912.0,
+          "leader_code": "龙蟠科技",
+          "leader_name": "603906",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1203",
+          "name": "非银金融",
+          "pct": 0.22,
+          "main_net": 585597136.0,
+          "main_ratio": 2.2,
+          "super_net": 771700432.0,
+          "large_net": -186103296.0,
+          "mid_net": -499889152.0,
+          "small_net": -85708032.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1302",
+          "name": "电池化学品",
+          "pct": 1.06,
+          "main_net": 589583936.0,
+          "main_ratio": 4.43,
+          "super_net": 367856496.0,
+          "large_net": 221727440.0,
+          "mid_net": 120588800.0,
+          "small_net": -715430656.0,
+          "leader_code": "龙蟠科技",
+          "leader_name": "603906",
+          "leader_pct": 1.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0578",
+          "name": "稀土永磁",
+          "pct": 1.38,
+          "main_net": 1419444368.0,
+          "main_ratio": 5.33,
+          "super_net": 1803495824.0,
+          "large_net": -384051456.0,
+          "mid_net": -764094208.0,
+          "small_net": -638831360.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1047",
+          "name": "数据安全",
+          "pct": -0.43,
+          "main_net": 1233764352.0,
+          "main_ratio": 2.6,
+          "super_net": 1887708928.0,
+          "large_net": -653944576.0,
+          "mid_net": -693019904.0,
+          "small_net": -543713024.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1075",
+          "name": "电子身份证",
+          "pct": -0.59,
+          "main_net": 1080439296.0,
+          "main_ratio": 5.4,
+          "super_net": 1547421504.0,
+          "large_net": -466982208.0,
+          "mid_net": -447836672.0,
+          "small_net": -632602880.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0885",
+          "name": "VPN",
+          "pct": 0.02,
+          "main_net": 1046553328.0,
+          "main_ratio": 5.47,
+          "super_net": 1469897968.0,
+          "large_net": -423344640.0,
+          "mid_net": -693477376.0,
+          "small_net": -353076224.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0897",
+          "name": "IPv6",
+          "pct": -0.09,
+          "main_net": 748904624.0,
+          "main_ratio": 3.72,
+          "super_net": 1225163184.0,
+          "large_net": -476258560.0,
+          "mid_net": -542316032.0,
+          "small_net": -206588928.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0604",
+          "name": "参股保险",
+          "pct": -1.39,
+          "main_net": 482309504.0,
+          "main_ratio": 2.2,
+          "super_net": 621560704.0,
+          "large_net": -139251200.0,
+          "mid_net": -536267520.0,
+          "small_net": 53958144.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1781",
+          "name": "华为鲲鹏",
+          "pct": -1.87,
+          "main_net": 476055040.0,
+          "main_ratio": 0.62,
+          "super_net": 1538842880.0,
+          "large_net": -1062787840.0,
+          "mid_net": -627917312.0,
+          "small_net": 150056448.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0524",
+          "name": "期货概念",
+          "pct": -0.25,
+          "main_net": 432869600.0,
+          "main_ratio": 3.33,
+          "super_net": 449155360.0,
+          "large_net": -16285760.0,
+          "mid_net": -148986992.0,
+          "small_net": -283882592.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK1129",
+          "name": "数字水印",
+          "pct": -2.3,
+          "main_net": 242892288.0,
+          "main_ratio": 1.31,
+          "super_net": 599797888.0,
+          "large_net": -356905600.0,
+          "mid_net": -198696448.0,
+          "small_net": -67212288.0,
+          "leader_code": "电科网安",
+          "leader_name": "002268",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0695",
+          "name": "小金属概念",
+          "pct": -0.98,
+          "main_net": 302380800.0,
+          "main_ratio": 0.6,
+          "super_net": 1228759552.0,
+          "large_net": -926378752.0,
+          "mid_net": -701004288.0,
+          "small_net": 398680576.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1108",
+          "name": "科创板做市股",
+          "pct": -1.48,
+          "main_net": 358235712.0,
+          "main_ratio": 2.01,
+          "super_net": -153365440.0,
+          "large_net": 511601152.0,
+          "mid_net": 132557312.0,
+          "small_net": -490793184.0,
+          "leader_code": "中芯国际",
+          "leader_name": "688981",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0711",
+          "name": "券商概念",
+          "pct": 0.29,
+          "main_net": 386977456.0,
+          "main_ratio": 1.88,
+          "super_net": 520385712.0,
+          "large_net": -133408256.0,
+          "mid_net": -370312448.0,
+          "small_net": -16665088.0,
+          "leader_code": "中银证券",
+          "leader_name": "601696",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0524",
+          "name": "期货概念",
+          "pct": -0.25,
+          "main_net": 432869600.0,
+          "main_ratio": 3.33,
+          "super_net": 449155360.0,
+          "large_net": -16285760.0,
+          "mid_net": -148986992.0,
+          "small_net": -283882592.0,
+          "leader_code": "浙江东方",
+          "leader_name": "600120",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1781",
+          "name": "华为鲲鹏",
+          "pct": -1.87,
+          "main_net": 476055040.0,
+          "main_ratio": 0.62,
+          "super_net": 1538842880.0,
+          "large_net": -1062787840.0,
+          "mid_net": -627917312.0,
+          "small_net": 150056448.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0604",
+          "name": "参股保险",
+          "pct": -1.39,
+          "main_net": 482309504.0,
+          "main_ratio": 2.2,
+          "super_net": 621560704.0,
+          "large_net": -139251200.0,
+          "mid_net": -536267520.0,
+          "small_net": 53958144.0,
+          "leader_code": "盛和资源",
+          "leader_name": "600392",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK0897",
+          "name": "IPv6",
+          "pct": -0.09,
+          "main_net": 748904624.0,
+          "main_ratio": 3.72,
+          "super_net": 1225163184.0,
+          "large_net": -476258560.0,
+          "mid_net": -542316032.0,
+          "small_net": -206588928.0,
+          "leader_code": "启明星辰",
+          "leader_name": "002439",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 814682.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 681510.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 593708.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 592471.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 564601.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 493530.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 454505.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为昇腾",
+          "华为盘古"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002368",
+        "name": "太极股份",
+        "pct": 432279.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "DRG/DIP",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 400325.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 395289.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002969",
+        "name": "嘉美包装",
+        "pct": 358100.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "海峡两岸",
+          "2026中报预增"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 338389.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "600111",
+        "name": "北方稀土",
+        "pct": 310950.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "000831",
+        "name": "中国稀土",
+        "pct": 292201.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 265894.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "华为鲲鹏",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 262403.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "002212",
+        "name": "天融信",
+        "pct": 246898.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "002724",
+        "name": "海洋王",
+        "pct": 245518.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "军工",
+          "无人机"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "002889",
+        "name": "东方嘉盛",
+        "pct": 238535.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "光刻机",
+          "特斯拉概念"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000678",
+        "name": "襄阳轴承",
+        "pct": 228250.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "农机"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "ok",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-24T23:00:05+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": -0.86,
+          "rsi30_change": -11.19
+        },
+        "chinext": {
+          "pct_change_points": -2.66,
+          "rsi30_change": -12.49
+        },
+        "star50": {
+          "pct_change_points": -3.6,
+          "rsi30_change": -5.77
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": -10.4
+    }
   }
 ]
