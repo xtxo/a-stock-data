@@ -1,60 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:28:50+08:00",
-  "trade_date": "2026-12-25",
-  "is_trading_day": true,
-  "market_phase": "收盘后",
+  "generated_at": "2026-12-25T23:01:09+08:00",
+  "trade_date": null,
+  "is_trading_day": false,
+  "market_phase": "非交易日/数据未进入当日",
   "indices": {
     "shanghai": {
       "name": "上证指数",
       "code": "000001",
-      "price": 3557.74,
-      "pct": -0.72,
-      "change": -25.98,
-      "volume": 386261986.0,
-      "amount": 556386297557.3,
-      "open": 3577.83,
-      "prev_close": 3583.72,
-      "high": 3600.39,
-      "low": 3555.59,
-      "rsi14_daily": 38.37,
-      "rsi14_30m": 30.44,
-      "rsi_alerts": [],
-      "latest_kline_date": "2026-12-25"
+      "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "chinext": {
       "name": "创业板指",
       "code": "399006",
-      "price": 2189.33,
-      "pct": -2.18,
-      "change": -48.71,
-      "volume": 155396267.0,
-      "amount": 307385208340.41,
-      "open": 2226.02,
-      "prev_close": 2238.04,
-      "high": 2250.14,
-      "low": 2189.33,
-      "rsi14_daily": 35.95,
-      "rsi14_30m": 20.06,
-      "rsi_alerts": [],
-      "latest_kline_date": "2026-12-25"
+      "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "star50": {
       "name": "科创50",
       "code": "000688",
-      "price": 1234.62,
-      "pct": -2.25,
-      "change": -28.44,
-      "volume": 9324841.0,
-      "amount": 72665329731.2,
-      "open": 1250.21,
-      "prev_close": 1263.06,
-      "high": 1266.81,
-      "low": 1219.84,
-      "rsi14_daily": 38.88,
-      "rsi14_30m": 36.09,
-      "rsi_alerts": [],
-      "latest_kline_date": "2026-12-25"
+      "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   },
   "breadth": {
@@ -97,7 +61,7 @@
         "pct": 10.023446083068848,
         "streak": 3,
         "industry": "家居用品",
-        "seal_fund": 3326044.0,
+        "seal_fund": 32591571.0,
         "open_count": 4
       },
       {
@@ -119,27 +83,27 @@
         "open_count": 0
       },
       {
-        "code": "600293",
-        "name": "三峡新材",
-        "pct": 9.90099048614502,
-        "streak": 2,
-        "industry": "玻璃玻纤",
-        "seal_fund": 7684308.0,
-        "open_count": 0
-      },
-      {
         "code": "600579",
         "name": "中化装备",
         "pct": 9.954751014709473,
         "streak": 2,
         "industry": "专用设备",
-        "seal_fund": 2765097.0,
+        "seal_fund": 80186355.0,
+        "open_count": 0
+      },
+      {
+        "code": "600293",
+        "name": "三峡新材",
+        "pct": 9.90099048614502,
+        "streak": 2,
+        "industry": "玻璃玻纤",
+        "seal_fund": 47372187.0,
         "open_count": 0
       }
     ]
   },
   "emotion_telemetry": {
-    "score": 70.9,
+    "score": 74.3,
     "label": "偏强",
     "note": "仅为盘面遥测分，不替代人工分析"
   },
@@ -606,7 +570,7 @@
       "rank": 1,
       "code": "002086",
       "name": "东方海洋",
-      "pct": 814682.0,
+      "pct": 1067283.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -618,7 +582,7 @@
       "rank": 2,
       "code": "002242",
       "name": "九阳股份",
-      "pct": 681510.0,
+      "pct": 769072.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -628,21 +592,9 @@
     },
     {
       "rank": 3,
-      "code": "002104",
-      "name": "恒宝股份",
-      "pct": 593708.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "电子身份证",
-        "数字货币"
-      ]
-    },
-    {
-      "rank": 4,
       "code": "000888",
       "name": "峨眉山A",
-      "pct": 592471.0,
+      "pct": 731829.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -651,22 +603,10 @@
       ]
     },
     {
-      "rank": 5,
-      "code": "002017",
-      "name": "东信和平",
-      "pct": 564601.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "电子身份证",
-        "跨境支付(CIPS)"
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "code": "002467",
       "name": "二六三",
-      "pct": 493530.0,
+      "pct": 595418.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -675,10 +615,22 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "code": "002104",
+      "name": "恒宝股份",
+      "pct": 584423.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "电子身份证",
+        "数字货币"
+      ]
+    },
+    {
+      "rank": 6,
       "code": "000158",
       "name": "常山北明",
-      "pct": 454505.0,
+      "pct": 576003.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -687,10 +639,22 @@
       ]
     },
     {
+      "rank": 7,
+      "code": "002017",
+      "name": "东信和平",
+      "pct": 526585.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "电子身份证",
+        "跨境支付(CIPS)"
+      ]
+    },
+    {
       "rank": 8,
       "code": "002368",
       "name": "太极股份",
-      "pct": 432279.0,
+      "pct": 505581.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -700,45 +664,9 @@
     },
     {
       "rank": 9,
-      "code": "000795",
-      "name": "英洛华",
-      "pct": 400325.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "稀土永磁",
-        "小金属概念"
-      ]
-    },
-    {
-      "rank": 10,
-      "code": "000721",
-      "name": "西安饮食",
-      "pct": 395289.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "预制菜",
-        "职业教育"
-      ]
-    },
-    {
-      "rank": 11,
-      "code": "002969",
-      "name": "嘉美包装",
-      "pct": 358100.0,
-      "heat": null,
-      "rank_change": null,
-      "concepts": [
-        "海峡两岸",
-        "2026中报预增"
-      ]
-    },
-    {
-      "rank": 12,
       "code": "002268",
       "name": "电科网安",
-      "pct": 338389.0,
+      "pct": 501223.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -747,46 +675,46 @@
       ]
     },
     {
-      "rank": 13,
-      "code": "600111",
-      "name": "北方稀土",
-      "pct": 310950.0,
+      "rank": 10,
+      "code": "002969",
+      "name": "嘉美包装",
+      "pct": 431593.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "稀土永磁",
-        "小金属概念"
+        "海峡两岸",
+        "2026中报预增"
       ]
     },
     {
-      "rank": 14,
-      "code": "000831",
-      "name": "中国稀土",
-      "pct": 292201.0,
+      "rank": 11,
+      "code": "000721",
+      "name": "西安饮食",
+      "pct": 414549.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "稀土永磁",
-        "小金属概念"
+        "预制菜",
+        "职业教育"
       ]
     },
     {
-      "rank": 15,
-      "code": "002642",
-      "name": "荣联科技",
-      "pct": 265894.0,
+      "rank": 12,
+      "code": "600410",
+      "name": "华胜天成",
+      "pct": 405819.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
         "华为鲲鹏",
-        "数据安全"
+        "网络安全"
       ]
     },
     {
-      "rank": 16,
+      "rank": 13,
       "code": "002583",
       "name": "海能达",
-      "pct": 262403.0,
+      "pct": 390758.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -795,22 +723,22 @@
       ]
     },
     {
-      "rank": 17,
-      "code": "002212",
-      "name": "天融信",
-      "pct": 246898.0,
+      "rank": 14,
+      "code": "003040",
+      "name": "楚天龙",
+      "pct": 373240.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
         "电子身份证",
-        "财税数字化"
+        "数字货币"
       ]
     },
     {
-      "rank": 18,
+      "rank": 15,
       "code": "002724",
       "name": "海洋王",
-      "pct": 245518.0,
+      "pct": 370165.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
@@ -819,54 +747,90 @@
       ]
     },
     {
-      "rank": 19,
-      "code": "002889",
-      "name": "东方嘉盛",
-      "pct": 238535.0,
+      "rank": 16,
+      "code": "002642",
+      "name": "荣联科技",
+      "pct": 361869.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
-        "光刻机",
-        "特斯拉概念"
+        "华为鲲鹏",
+        "数据安全"
       ]
     },
     {
-      "rank": 20,
+      "rank": 17,
+      "code": "000795",
+      "name": "英洛华",
+      "pct": 352646.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "稀土永磁",
+        "小金属概念"
+      ]
+    },
+    {
+      "rank": 18,
+      "code": "300308",
+      "name": "中际旭创",
+      "pct": 286842.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "共封装光学(CPO)",
+        "F5G概念"
+      ]
+    },
+    {
+      "rank": 19,
       "code": "000678",
       "name": "襄阳轴承",
-      "pct": 228250.0,
+      "pct": 278337.0,
       "heat": null,
       "rank_change": null,
       "concepts": [
         "减速器",
         "农机"
       ]
+    },
+    {
+      "rank": 20,
+      "code": "002384",
+      "name": "东山精密",
+      "pct": 235834.0,
+      "heat": null,
+      "rank_change": null,
+      "concepts": [
+        "共封装光学(CPO)",
+        "光纤概念"
+      ]
     }
   ],
   "source_health": {
-    "indexes_rsi": "ok",
+    "indexes_rsi": "error: GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "breadth": "ok",
     "board_flow": "ok",
     "limit_pool": "ok",
     "hot_list": "ok"
   },
   "vs_1h": {
-    "reference_at": "2026-12-24T23:00:05+08:00",
+    "reference_at": "2026-12-25T15:28:50+08:00",
     "indices": {
       "shanghai": {
-        "pct_change_points": -0.86,
-        "rsi30_change": -11.19
+        "pct_change_points": null,
+        "rsi30_change": null
       },
       "chinext": {
-        "pct_change_points": -2.66,
-        "rsi30_change": -12.49
+        "pct_change_points": null,
+        "rsi30_change": null
       },
       "star50": {
-        "pct_change_points": -3.6,
-        "rsi30_change": -5.77
+        "pct_change_points": null,
+        "rsi30_change": null
       }
     },
     "up_ratio": 0.0,
-    "emotion_score": -10.4
+    "emotion_score": 3.4
   }
 }
