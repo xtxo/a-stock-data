@@ -132852,5 +132852,850 @@
       "up_ratio": 0.0,
       "emotion_score": 3.8
     }
+  },
+  {
+    "schema_version": 1,
+    "generated_at": "2026-12-30T15:41:40+08:00",
+    "trade_date": null,
+    "is_trading_day": false,
+    "market_phase": "非交易日/数据未进入当日",
+    "indices": {
+      "shanghai": {
+        "name": "上证指数",
+        "code": "000001",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      },
+      "chinext": {
+        "name": "创业板指",
+        "code": "399006",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      },
+      "star50": {
+        "name": "科创50",
+        "code": "000688",
+        "error": "GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      }
+    },
+    "breadth": {
+      "up": 100,
+      "down": 0,
+      "flat": 0,
+      "total": 100,
+      "up_ratio": 100.0,
+      "strong_ge_5pct": 100,
+      "weak_le_minus5pct": 0
+    },
+    "limit_emotion": {
+      "limit_up": 41,
+      "broken": 18,
+      "limit_down": 0,
+      "seal_success_rate": 69.5,
+      "max_streak": 3,
+      "streak_leaders": [
+        {
+          "code": "600665",
+          "name": "天地源",
+          "pct": 10.035842895507812,
+          "streak": 3,
+          "industry": "房地产开",
+          "seal_fund": 32453510.0,
+          "open_count": 0
+        },
+        {
+          "code": "002912",
+          "name": "中新赛克",
+          "pct": 10.019342422485352,
+          "streak": 2,
+          "industry": "计算机设",
+          "seal_fund": 297249192.0,
+          "open_count": 0
+        },
+        {
+          "code": "000590",
+          "name": "古汉医药",
+          "pct": 9.945504188537598,
+          "streak": 2,
+          "industry": "中药Ⅱ",
+          "seal_fund": 276130366.0,
+          "open_count": 0
+        },
+        {
+          "code": "300779",
+          "name": "惠城环保",
+          "pct": 20.007410049438477,
+          "streak": 2,
+          "industry": "环境治理",
+          "seal_fund": 248985557.0,
+          "open_count": 1
+        },
+        {
+          "code": "002439",
+          "name": "启明星辰",
+          "pct": 10.020661354064941,
+          "streak": 2,
+          "industry": "软件开发",
+          "seal_fund": 115799601.0,
+          "open_count": 7
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "pct": 10.01540756225586,
+          "streak": 2,
+          "industry": "软件开发",
+          "seal_fund": 90438096.0,
+          "open_count": 0
+        },
+        {
+          "code": "000402",
+          "name": "金 融 街",
+          "pct": 10.119048118591309,
+          "streak": 2,
+          "industry": "房地产开",
+          "seal_fund": 23372851.0,
+          "open_count": 0
+        },
+        {
+          "code": "605255",
+          "name": "天普股份",
+          "pct": 10.0,
+          "streak": 2,
+          "industry": "汽车零部",
+          "seal_fund": 2828969.0,
+          "open_count": 1
+        }
+      ]
+    },
+    "emotion_telemetry": {
+      "score": 77.3,
+      "label": "高热",
+      "note": "仅为盘面遥测分，不替代人工分析"
+    },
+    "fund_flow": {
+      "industry_top_in": [
+        {
+          "code": "BK1033",
+          "name": "电池",
+          "pct": 1.27,
+          "main_net": 3563024384.0,
+          "main_ratio": 6.06,
+          "super_net": 1829351936.0,
+          "large_net": 1733672448.0,
+          "mid_net": -932602112.0,
+          "small_net": -2615890432.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1200",
+          "name": "电力设备",
+          "pct": -1.32,
+          "main_net": 2331449344.0,
+          "main_ratio": 2.31,
+          "super_net": 1341946112.0,
+          "large_net": 989503232.0,
+          "mid_net": -1268012032.0,
+          "small_net": -1074479360.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1302",
+          "name": "电池化学品",
+          "pct": 3.25,
+          "main_net": 2017822048.0,
+          "main_ratio": 8.42,
+          "super_net": 1303304800.0,
+          "large_net": 714517248.0,
+          "mid_net": -499079424.0,
+          "small_net": -1507978752.0,
+          "leader_code": "天赐材料",
+          "leader_name": "002709",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0478",
+          "name": "有色金属",
+          "pct": -0.08,
+          "main_net": 1812210176.0,
+          "main_ratio": 2.8,
+          "super_net": 1033965312.0,
+          "large_net": 778244864.0,
+          "mid_net": -580650752.0,
+          "small_net": -1233982976.0,
+          "leader_code": "紫金矿业",
+          "leader_name": "601899",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1303",
+          "name": "锂电池",
+          "pct": 0.44,
+          "main_net": 1558398176.0,
+          "main_ratio": 5.54,
+          "super_net": 547774944.0,
+          "large_net": 1010623232.0,
+          "mid_net": -399505152.0,
+          "small_net": -1150514432.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1027",
+          "name": "小金属",
+          "pct": 2.55,
+          "main_net": 1539848496.0,
+          "main_ratio": 7.19,
+          "super_net": 1036187184.0,
+          "large_net": 503661312.0,
+          "mid_net": -294960896.0,
+          "small_net": -1239794176.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1625",
+          "name": "钨",
+          "pct": 5.94,
+          "main_net": 672091360.0,
+          "main_ratio": 12.46,
+          "super_net": 526709024.0,
+          "large_net": 145382336.0,
+          "mid_net": -141514336.0,
+          "small_net": -530577008.0,
+          "leader_code": "翔鹭钨业",
+          "leader_name": "002842",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1519",
+          "name": "电动乘用车",
+          "pct": 0.58,
+          "main_net": 656947376.0,
+          "main_ratio": 11.59,
+          "super_net": 521444144.0,
+          "large_net": 135503232.0,
+          "mid_net": -344414896.0,
+          "small_net": -312532464.0,
+          "leader_code": "比亚迪",
+          "leader_name": "002594",
+          "leader_pct": 0.0
+        }
+      ],
+      "industry_top_out": [
+        {
+          "code": "BK1262",
+          "name": "乘用车",
+          "pct": -0.46,
+          "main_net": 602973856.0,
+          "main_ratio": 8.09,
+          "super_net": 510773808.0,
+          "large_net": 92200048.0,
+          "mid_net": -373770944.0,
+          "small_net": -229202912.0,
+          "leader_code": "比亚迪",
+          "leader_name": "002594",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1209",
+          "name": "建筑装饰",
+          "pct": -1.17,
+          "main_net": 619864496.0,
+          "main_ratio": 3.5,
+          "super_net": 388987184.0,
+          "large_net": 230877312.0,
+          "mid_net": -236946688.0,
+          "small_net": -380664320.0,
+          "leader_code": "中国建筑",
+          "leader_name": "601668",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1283",
+          "name": "银行",
+          "pct": 1.01,
+          "main_net": 625979648.0,
+          "main_ratio": 1.71,
+          "super_net": -743764224.0,
+          "large_net": 1369743872.0,
+          "mid_net": 225935872.0,
+          "small_net": -851915520.0,
+          "leader_code": "宁波银行",
+          "leader_name": "002142",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0475",
+          "name": "银行Ⅱ",
+          "pct": 1.01,
+          "main_net": 625979648.0,
+          "main_ratio": 1.71,
+          "super_net": -743764224.0,
+          "large_net": 1369743872.0,
+          "mid_net": 225935872.0,
+          "small_net": -851915520.0,
+          "leader_code": "宁波银行",
+          "leader_name": "002142",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1519",
+          "name": "电动乘用车",
+          "pct": 0.58,
+          "main_net": 656947376.0,
+          "main_ratio": 11.59,
+          "super_net": 521444144.0,
+          "large_net": 135503232.0,
+          "mid_net": -344414896.0,
+          "small_net": -312532464.0,
+          "leader_code": "比亚迪",
+          "leader_name": "002594",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1625",
+          "name": "钨",
+          "pct": 5.94,
+          "main_net": 672091360.0,
+          "main_ratio": 12.46,
+          "super_net": 526709024.0,
+          "large_net": 145382336.0,
+          "mid_net": -141514336.0,
+          "small_net": -530577008.0,
+          "leader_code": "翔鹭钨业",
+          "leader_name": "002842",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1027",
+          "name": "小金属",
+          "pct": 2.55,
+          "main_net": 1539848496.0,
+          "main_ratio": 7.19,
+          "super_net": 1036187184.0,
+          "large_net": 503661312.0,
+          "mid_net": -294960896.0,
+          "small_net": -1239794176.0,
+          "leader_code": "北方稀土",
+          "leader_name": "600111",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1303",
+          "name": "锂电池",
+          "pct": 0.44,
+          "main_net": 1558398176.0,
+          "main_ratio": 5.54,
+          "super_net": 547774944.0,
+          "large_net": 1010623232.0,
+          "mid_net": -399505152.0,
+          "small_net": -1150514432.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        }
+      ],
+      "concept_top_in": [
+        {
+          "code": "BK0968",
+          "name": "固态电池",
+          "pct": -0.33,
+          "main_net": 3292033792.0,
+          "main_ratio": 3.43,
+          "super_net": 1692539136.0,
+          "large_net": 1599494656.0,
+          "mid_net": -1019336448.0,
+          "small_net": -2258721792.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0574",
+          "name": "锂电池概念",
+          "pct": -0.9,
+          "main_net": 3136910336.0,
+          "main_ratio": 2.11,
+          "super_net": 1853356800.0,
+          "large_net": 1283553536.0,
+          "mid_net": -1320237312.0,
+          "small_net": -1813839104.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0999",
+          "name": "茅指数",
+          "pct": 0.94,
+          "main_net": 2807455232.0,
+          "main_ratio": 3.55,
+          "super_net": -174950656.0,
+          "large_net": 2982405888.0,
+          "mid_net": 49034496.0,
+          "small_net": -2856489472.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1710",
+          "name": "先进制造风格",
+          "pct": 0.27,
+          "main_net": 2639625984.0,
+          "main_ratio": 2.88,
+          "super_net": 1342232832.0,
+          "large_net": 1297393152.0,
+          "mid_net": -494370304.0,
+          "small_net": -2145255680.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1000",
+          "name": "宁组合",
+          "pct": 1.15,
+          "main_net": 2403853056.0,
+          "main_ratio": 5.47,
+          "super_net": 1171827968.0,
+          "large_net": 1232025088.0,
+          "mid_net": -932254208.0,
+          "small_net": -1471598848.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0695",
+          "name": "小金属概念",
+          "pct": 0.35,
+          "main_net": 2310044672.0,
+          "main_ratio": 3.7,
+          "super_net": 1490124800.0,
+          "large_net": 819919872.0,
+          "mid_net": -766967296.0,
+          "small_net": -1537984000.0,
+          "leader_code": "紫金矿业",
+          "leader_name": "601899",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1648",
+          "name": "电池技术",
+          "pct": -1.12,
+          "main_net": 2279968512.0,
+          "main_ratio": 1.31,
+          "super_net": 1242155008.0,
+          "large_net": 1037813504.0,
+          "mid_net": -1292683264.0,
+          "small_net": -993146624.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1139",
+          "name": "中特估",
+          "pct": 1.78,
+          "main_net": 2220617472.0,
+          "main_ratio": 3.42,
+          "super_net": 488863744.0,
+          "large_net": 1731753728.0,
+          "mid_net": -757732352.0,
+          "small_net": -1462885632.0,
+          "leader_code": "中国船舶",
+          "leader_name": "600150",
+          "leader_pct": 1.0
+        }
+      ],
+      "concept_top_out": [
+        {
+          "code": "BK0552",
+          "name": "机构重仓",
+          "pct": -0.62,
+          "main_net": 1948040448.0,
+          "main_ratio": 0.47,
+          "super_net": -346891008.0,
+          "large_net": 2294931456.0,
+          "mid_net": -641064960.0,
+          "small_net": -1404891136.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1173",
+          "name": "锂矿概念",
+          "pct": 0.29,
+          "main_net": 2081308928.0,
+          "main_ratio": 5.76,
+          "super_net": 451193344.0,
+          "large_net": 1630115584.0,
+          "mid_net": -702243328.0,
+          "small_net": -1379065600.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1666",
+          "name": "大盘价值",
+          "pct": 2.0,
+          "main_net": 2138595328.0,
+          "main_ratio": 3.05,
+          "super_net": 150657280.0,
+          "large_net": 1987938048.0,
+          "mid_net": -889775616.0,
+          "small_net": -1248819712.0,
+          "leader_code": "天赐材料",
+          "leader_name": "002709",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0989",
+          "name": "储能概念",
+          "pct": -1.47,
+          "main_net": 2151962880.0,
+          "main_ratio": 1.67,
+          "super_net": 1087356416.0,
+          "large_net": 1064606464.0,
+          "mid_net": -1386531840.0,
+          "small_net": -780620288.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK1139",
+          "name": "中特估",
+          "pct": 1.78,
+          "main_net": 2220617472.0,
+          "main_ratio": 3.42,
+          "super_net": 488863744.0,
+          "large_net": 1731753728.0,
+          "mid_net": -757732352.0,
+          "small_net": -1462885632.0,
+          "leader_code": "中国船舶",
+          "leader_name": "600150",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1648",
+          "name": "电池技术",
+          "pct": -1.12,
+          "main_net": 2279968512.0,
+          "main_ratio": 1.31,
+          "super_net": 1242155008.0,
+          "large_net": 1037813504.0,
+          "mid_net": -1292683264.0,
+          "small_net": -993146624.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        },
+        {
+          "code": "BK0695",
+          "name": "小金属概念",
+          "pct": 0.35,
+          "main_net": 2310044672.0,
+          "main_ratio": 3.7,
+          "super_net": 1490124800.0,
+          "large_net": 819919872.0,
+          "mid_net": -766967296.0,
+          "small_net": -1537984000.0,
+          "leader_code": "紫金矿业",
+          "leader_name": "601899",
+          "leader_pct": 1.0
+        },
+        {
+          "code": "BK1000",
+          "name": "宁组合",
+          "pct": 1.15,
+          "main_net": 2403853056.0,
+          "main_ratio": 5.47,
+          "super_net": 1171827968.0,
+          "large_net": 1232025088.0,
+          "mid_net": -932254208.0,
+          "small_net": -1471598848.0,
+          "leader_code": "宁德时代",
+          "leader_name": "300750",
+          "leader_pct": 0.0
+        }
+      ]
+    },
+    "hot_stocks": [
+      {
+        "rank": 1,
+        "code": "002212",
+        "name": "天融信",
+        "pct": 1408697.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "财税数字化"
+        ]
+      },
+      {
+        "rank": 2,
+        "code": "002439",
+        "name": "启明星辰",
+        "pct": 978026.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数据安全",
+          "电子身份证"
+        ]
+      },
+      {
+        "rank": 3,
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 890021.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ]
+      },
+      {
+        "rank": 4,
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 777859.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "预制菜",
+          "职业教育"
+        ]
+      },
+      {
+        "rank": 5,
+        "code": "000888",
+        "name": "峨眉山A",
+        "pct": 765772.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "冰雪产业",
+          "啤酒概念"
+        ]
+      },
+      {
+        "rank": 6,
+        "code": "601360",
+        "name": "三六零",
+        "pct": 579821.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "国产操作系统",
+          "数据安全"
+        ]
+      },
+      {
+        "rank": 7,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 567959.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "数字货币",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 8,
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 509997.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "跨境支付(CIPS)"
+        ]
+      },
+      {
+        "rank": 9,
+        "code": "002467",
+        "name": "二六三",
+        "pct": 496314.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 10,
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 474060.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "稀土永磁",
+          "小金属概念"
+        ]
+      },
+      {
+        "rank": 11,
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": 463572.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "净水概念",
+          "家用电器"
+        ]
+      },
+      {
+        "rank": 12,
+        "code": "603232",
+        "name": "格尔软件",
+        "pct": 463292.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 13,
+        "code": "002474",
+        "name": "榕基软件",
+        "pct": 460740.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "云办公",
+          "Web3.0"
+        ]
+      },
+      {
+        "rank": 14,
+        "code": "003029",
+        "name": "吉大正元",
+        "pct": 410148.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "量子科技"
+        ]
+      },
+      {
+        "rank": 15,
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 402081.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "电子身份证",
+          "数字货币"
+        ]
+      },
+      {
+        "rank": 16,
+        "code": "603169",
+        "name": "兰石重装",
+        "pct": 389385.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "超超临界发电",
+          "光热发电"
+        ]
+      },
+      {
+        "rank": 17,
+        "code": "000837",
+        "name": "秦川机床",
+        "pct": 373555.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "减速器",
+          "工业母机"
+        ]
+      },
+      {
+        "rank": 18,
+        "code": "002583",
+        "name": "海能达",
+        "pct": 363842.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "卫星导航"
+        ]
+      },
+      {
+        "rank": 19,
+        "code": "002235",
+        "name": "安妮股份",
+        "pct": 360538.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "Web3.0",
+          "数据要素"
+        ]
+      },
+      {
+        "rank": 20,
+        "code": "000066",
+        "name": "中国长城",
+        "pct": 319549.0,
+        "heat": null,
+        "rank_change": null,
+        "concepts": [
+          "量子科技",
+          "国产操作系统"
+        ]
+      }
+    ],
+    "source_health": {
+      "indexes_rsi": "error: GET failed: https://push2his.eastmoney.com/api/qt/stock/kline/get: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "breadth": "ok",
+      "board_flow": "ok",
+      "limit_pool": "ok",
+      "hot_list": "ok"
+    },
+    "vs_1h": {
+      "reference_at": "2026-12-29T15:55:42+08:00",
+      "indices": {
+        "shanghai": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "chinext": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        },
+        "star50": {
+          "pct_change_points": null,
+          "rsi30_change": null
+        }
+      },
+      "up_ratio": 0.0,
+      "emotion_score": -3.6
+    }
   }
 ]
